@@ -5,6 +5,37 @@ namespace FishEyes;
 
 internal static class ImageExample
 {
+    // Same workload as the Rust --benchmark mode, including the previous grid hint.
+    public static object Benchmark(string input, string? alternate)
+    {
+        using var source = Cv2.ImDecode(File.ReadAllBytes(input), ImreadModes.Color);
+        using var other = alternate == null ? null : Cv2.ImDecode(File.ReadAllBytes(alternate), ImreadModes.Color);
+        var detector = new BoardDetector();
+        using var recognizer = new PieceRecognizer();
+        BoardDetection? board = null;
+        Recognition? previous = null;
+        var samples = new List<double>();
+        var placements = new string?[2];
+        for (int i = -5; i < 31; ++i)
+        {
+            var frame = i % 2 == 0 || other == null ? source : other;
+            var watch = System.Diagnostics.Stopwatch.StartNew();
+            board = detector.Detect(frame, board?.Bounds) ?? throw new InvalidOperationException("No board");
+            previous = recognizer.Recognize(frame, board.Bounds, previous);
+            watch.Stop();
+            if (previous.MinConfidence < .6 || previous.MeanConfidence < .95)
+                throw new InvalidOperationException("Uncertain board");
+            int index = i % 2 == 0 ? 0 : 1;
+            string placement = previous.Position.Placement;
+            if (placements[index] != null && placements[index] != placement)
+                throw new InvalidOperationException("Inconsistent recognition");
+            placements[index] = placement;
+            if (i >= 0) samples.Add(watch.Elapsed.TotalMilliseconds);
+        }
+        samples.Sort();
+        return new { placement = placements[0], alternatePlacement = placements[1], samples = samples.Count, medianMs = samples[15], p95Ms = samples[29] };
+    }
+
     // Render the actual application controls off-screen. Windows deliberately
     // omits live overlay windows from screenshots, including README captures.
     public static object RenderReadme(string input, string outputDirectory)

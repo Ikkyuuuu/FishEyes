@@ -25,6 +25,8 @@ internal static class TestProgram
             if (args.Contains("--window-test")) return SelfTests.RunGui(sample, output, windowMode: true);
             var report = args.Contains("--readme-image")
                 ? ImageExample.RenderReadme(sample, Path.GetDirectoryName(output)!)
+                : args.Contains("--benchmark")
+                ? ImageExample.Benchmark(sample, Value("--alternate"))
                 : args.Contains("--build-themes")
                 ? ThemePack.Build(sample, Path.GetDirectoryName(output)!)
                 : args.Contains("--inspect-image")

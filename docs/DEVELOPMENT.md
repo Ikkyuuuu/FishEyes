@@ -1,143 +1,94 @@
-# Development notes
+# Developing FishEyes
 
-Run the commands below from the repository root.
+The application is a Windows x64 Rust binary. The C# solution remains available for comparison, theme generation, and documentation image tools. Building or running the Rust application does not require .NET or OpenCV.
 
-## Build from source
+## Build and run
 
-Requirements: Windows x64, the **.NET 10 SDK**, and PowerShell. Run from the repository root:
+Install PowerShell 7 and stable Rust for Windows x64. The default MSVC toolchain needs the Visual Studio C++ build tools and Windows SDK. For the GNU toolchain, put MinGW's `windres` and `dlltool` on PATH. Run from the repository root.
 
 ```powershell
-# Run the source application
-dotnet run --project src/FishEyes
-
-# Run deterministic tests and publish the standalone executable
 .\scripts\build.ps1 -Test
+.\FishEyes.exe
 ```
 
-Open `FishEyes.slnx` in an IDE that supports .NET 10, or use `dotnet build FishEyes.slnx`.
+The script verifies the pinned Stockfish ZIP and ONNX Runtime DLL, fetches any missing dependencies, tests the release profile, builds the executable, and copies it to the root. The distribution folder is `artifacts/publish/rust-win-x64`. Keep its notices and the window-mode launcher with the executable when distributing. The EXE is ignored by Git because it exceeds the GitHub per-file size limit.
 
-To verify the published executable's embedded engine without opening the overlay, run `FishEyes.exe --engine-check <report.json>`. This hashes the embedded archive, analyzes both sides of the starting position locally, verifies cache reuse, writes a JSON report and exits (nonzero on failure).
+For development after the first build, run the following in PowerShell. The environment helper also recognizes a project-local rustup installation under `artifacts/rust-toolchain`. For GNU tools on Windows, it uses a short target path when the source directory contains non-ASCII characters. If the volume has short names disabled, set `CARGO_TARGET_DIR` to an ASCII directory before building.
 
-## Temporary window mode
+```powershell
+. .\scripts\rust-env.ps1
+cargo run --release --locked -- --window
+cargo fmt --all -- --check
+cargo clippy --release --locked --all-targets -- -D warnings
+```
 
-For README screenshots, close the existing instance and double-click `FishEyes-Window.cmd` beside the executable. It runs `./FishEyes.exe --window` (from source: `dotnet run --project src/FishEyes -- --window`). This opens a normal, capturable window with a title bar. It is not always on top, and suggested moves appear only in its board preview. The scanner masks this window inside its own recognition image so the preview cannot become a second input board; screenshot tools still see it normally. Keep the actual board uncovered while analysis is running.
-
-This option is not saved. Launch without `--window` to return to the normal overlay.
+Close any existing instance first. The normal overlay stays on top and draws click-through arrows over the board. The optional `--window` mode uses a standard title bar, keeps the window visible to screenshot tools, masks the panel inside the recognition image and shows moves only in the preview. The mode resets on exit.
 
 ## Tests
 
-Tests live in a separate executable project and are not bundled in the application. The runner exits with a nonzero status on failure; use the scripts below rather than `dotnet test`.
-
 ```powershell
-# Deterministic tests; no engine network calls
 .\scripts\test.ps1
-
-# Integration test against bundled local Stockfish (no analysis network calls)
 .\scripts\test.ps1 -LocalEngine
-
-# Optional interactive desktop test; temporarily opens a sample board
 .\scripts\test.ps1 -Gui
+.\scripts\test.ps1 -Themes
 ```
 
-Tests cover board detection, recognition, orientation, move legality, caching, request deduplication, cancellation, and retry backoff. The GUI test additionally verifies live screen capture, both arrows, click-through behavior, and pausing. Reports and generated test images go in `artifacts/test-results/`.
+- The default suite checks the supplied screenshots, scaled and flipped boards, live moves, confidence gates, chess legality, UCI parsing, cancellation, cache validation, and off-screen rendering. It writes a sample preview to `artifacts/test-results/rust-panel.png`.
+- `-LocalEngine` runs `--engine-check artifacts/test-results/rust-engine.json` on the release executable. It checks the archive hash, analyzes both sides of the starting position at target depth 40, verifies process and cache reuse, and exits with a nonzero code on failure.
+- `-Gui` temporarily displays a fixture on an interactive Windows desktop. Leave it unobstructed. The check exercises live capture, depth adjustment, preview, both move suggestions, the arrow layer, and pause in both display modes. The test application uses an isolated cache under `artifacts/test-results/rust`.
+- `-Themes` renders two boards per included set from the original sprites in `artifacts/themes`. See [the theme catalog](../assets/themes/README.md) to refresh those optional assets. Normal builds use the checked-in Brotli pack.
 
-The GUI test also opens and closes the detected-board preview, reverses its animation mid-transition, checks screen-edge placement, and verifies preview updates without extra engine requests. The preview renders the recognition result in a consistent piece style, including uncertain observations that are never sent for analysis. Pausing or losing the board clears it. Its 150ms expansion animation follows the Windows animation preference and responds immediately with an ease-out curve. Reversals shorten their duration to match the remaining distance. A cached board bitmap is prepared before the transition and reused until the position, moves, orientation, size, or DPI changes. Monitor geometry is calculated once per transition, and each frame batches movement and resizing into one window update.
-
-The preview uses embedded Chess.com Neo PNGs from `assets/pieces/neo/` and reuses the screen overlay's arrow renderer and analysis results. Position changes, uncertainty, pause, and depth changes clear its arrows; late results for another position are ignored. The GUI suite checks these cases and flipped orientation.
-
-GitHub Actions runs the deterministic tests and publishes a downloadable Windows build on pushes and pull requests. Interactive GUI tests and real-engine checks are opt-in local checks. The first build downloads the pinned Stockfish distribution and verifies its SHA-256; subsequent builds reuse it. The finished executable is fully offline.
-
-### Analyze an image
-
-To run board detection, recognition, and real engine analysis on another image:
+## Measuring recognition
 
 ```powershell
-dotnet run --project tests/FishEyes.Tests -c Release -- --analyze-image --sample "path/to/board.png" --output artifacts/image-example/analysis.json
+.\scripts\benchmark.ps1
 ```
 
-This uses depth 12 and saves a recognition/analysis report plus `move-arrows.png` beside the report. It uses the application's own arrow renderer and checks recognition confidence and move legality before producing the image.
+Build the Rust release first. This comparison also needs the .NET 10 SDK to run the C# reference. Both programs decode the same Band Class fixture before timing. The first workload repeats the unmodified board. The second alternates the initial position with a copy showing e2–e4, so the entire board cannot be reused. Each program gets five warm-up scans followed by 31 measured scans per workload. The reports in `artifacts/bench` give median and 95th-percentile elapsed milliseconds. These timings cover grid detection, recognition and their caches. They exclude process startup, image decoding, desktop capture, UI rendering and Stockfish. Run without other CPU-intensive jobs for comparable results.
 
-To diagnose a detection or recognition failure without calling the engine:
+To inspect a PNG or JPEG, or measure another pair of positions, run the release binary through Cargo. Inspection reports include board bounds, orientation, placement, confidence and per-square template diagnostics. When the fallback classifier is selected, `templateSquares` describes the rejected template attempt.
 
 ```powershell
-dotnet run --project tests/FishEyes.Tests -c Release -- --inspect-image --sample "path/to/board.png" --output artifacts/inspection/report.json
+cargo run --release --locked -- --inspect-image --sample board.png --output artifacts/inspection.json
+cargo run --release --locked -- --benchmark --sample before.png --alternate after.png --output artifacts/timing.json
 ```
 
-The report includes grid bounds, matched theme, each square's match error, runner-up margin and annotation coverage, and the final recognized position.
+## Architecture
 
-To make a README image with a board on the left and the actual FishEyes controls on the right:
+| Location | Responsibility |
+| --- | --- |
+| `src/main.rs` | Application modes, inspection and timing reports |
+| `src/ui/` | Native Win32 panel, preview, arrows, desktop capture and asynchronous work |
+| `src/vision/grid.rs` | Grid candidates, checker colors and native-resolution edge refinement |
+| `src/vision/tiles.rs` | Area resampling, Gaussian filtering, background estimation and annotation masks |
+| `src/vision/themes.rs` | Theme catalog, coarse ranking, offset search and confidence gates |
+| `src/vision/model.rs` | Lazy ONNX inference using model metadata |
+| `src/chess.rs` | Position encoding, orientation and move legality |
+| `src/engine.rs` | Stockfish process, UCI protocol, cancellation, backoff and persistent cache |
+| `src/bundle.rs`, `build.rs` | Embedded Windows resources, verified installation and engine source distribution |
+
+The capture worker reuses a top-down 32-bit bitmap on each display. When the last board rectangle still fits, it compares every row with the previous capture. A byte-for-byte match reuses the recognition. If pixels differ, the scanner verifies the prior grid or searches for seven evenly spaced internal edges on each axis. It scores the alternating square colors, grid alignment and size, then refines the boundaries.
+
+The matcher filters the 40-pixel BGRA templates and board tiles at the same bandwidth. Connected saturated strokes spanning multiple squares are masked. It first tries the last accepted theme. A square result is reusable only when its filtered pixels, background and mask match. Otherwise it compares all pieces and an empty square with small offsets. It stops a comparison once its accumulated error cannot improve the best two candidates. When necessary, a coarse pass ranks all themes and full comparisons select among the best three.
+
+A tile is uncertain if its error exceeds 14, the runner-up margin is too small, or over 45% of its matching region is masked. A rejected annotated board cannot be overridden by the neural classifier. Other unmatched artwork uses the bundled [chessvision model](../assets/models/README.md). ONNX Runtime 1.30.0 is extracted and loaded only when needed. A position needs minimum confidence 0.60, mean confidence 0.95, and at least one valid turn assumption before analysis.
+
+## Local analysis and privacy
+
+Captures stay in memory. Normal operation sends no images or positions over the network. Two consecutive reliable observations of the same position are required. The UI assigns a generation to each search. Pause, changes to the board or depth, and lost confidence cancel outdated work and prevent late results from drawing arrows. A single worker serializes both sides on a reusable, below-normal-priority Stockfish process.
+
+Stockfish uses 1–2 threads, 128 MiB of hash, MultiPV 1, and `go depth <target> movetime 500` for each side separately. Completed principal-variation scores are reported from White's perspective. The 15-second watchdog covers installation, startup and protocol responses. Interrupted searches discard the process and unread output. Failures back off from 15 seconds up to five minutes. See [engine packaging](../assets/engine/README.md).
+
+The cache remains compatible with `%LOCALAPPDATA%\FishEyes\analysis-cache-local-v1.json`. Keys include the engine and protocol revision, threads, hash, time budget, target depth and full FEN. Cached and newly returned moves both pass legality checks.
+
+A full axis-aligned board must be visible on one display. Unusual endgames can confuse orientation. Castling rights, en passant, repetition, and the half-move clock cannot be recovered from a single screenshot.
+
+## Reference tools
+
+The optional C# sources in `src/FishEyes` and `tests/FishEyes.Tests` use the .NET 10 SDK. The original test runner still provides `--analyze-image`, `--readme-image`, `--build-themes` and `--theme-tests`. For example, the following command writes a composed documentation image with the reference UI.
 
 ```powershell
-dotnet run --project tests/FishEyes.Tests -c Release -- --readme-image --sample "path/to/board.png" --output artifacts/readme-capture/report.json
+dotnet run --project tests/FishEyes.Tests -c Release -- --readme-image --sample tests/FishEyes.Tests/Fixtures/sample-board.png --output artifacts/readme-capture/report.json
 ```
 
-This recognizes the supplied screenshot, gets both depth-12 engine results (using the normal cache), and renders the application's controls and arrows directly into `board-and-overlay.png`. It is a composed documentation image, not a desktop screenshot. This avoids Windows capture exclusion removing the overlay. The report records the position and engine moves used; no desktop windows are shown or captured by this command.
-
-## Project structure
-
-```text
-FishEyes.slnx
-src/FishEyes/
-  Core/             Chess positions and move validation
-  Services/         Screen capture and cached engine requests
-  Vision/           Grid detection, theme matching and ONNX recognition
-  UI/               Control panel and arrow overlay
-  Program.cs        Application entry point
-tests/FishEyes.Tests/
-  Fixtures/         Sample board used by tests
-assets/models/      Bundled ONNX model
-assets/themes/      Bundled Chess.com templates and source manifest
-assets/engine/      Stockfish download manifest (archive fetched during build)
-scripts/            Build and test entry points
-docs/               User guide and screenshots
-licenses/           Third-party notices
-.github/workflows/  Windows CI build
-```
-
-Generated build output, IDE files, and test reports are ignored by Git. Publishing also copies `FishEyes.exe` to the root for convenience. The offline executable exceeds GitHub's 100 MiB Git file limit, so it is ignored and distributed through GitHub Releases or Actions artifacts.
-
-## Piece themes
-
-Recognition first compares each square against a consistent Chess.com theme. A coarse pass ranks the bundled sets, then full comparisons refine the best three with small positional offsets. Transparent sprites are composited against the estimated square color, allowing textured and highlighted boards. Ambiguous or poor template matches are rejected. The last successful theme is tried first on subsequent frames; changing skins triggers another catalog search. The original ONNX classifier provides a fallback for other artwork.
-
-Grid bounds are refined against the actual color transitions at native screen resolution, avoiding the extra pixel introduced by contour outlines. Template confidence values are fit scores, not calibrated probabilities.
-
-Captured tiles and premultiplied sprite templates receive the same light Gaussian smoothing at 40px resolution. This reduces thin-outline differences caused by browser scaling without relaxing the absolute-error or ambiguity gates. Regression fixtures include a Bases board with highlighted squares and a review badge, checked at three sizes.
-
-Before template matching, a board-wide annotation mask finds saturated, connected strokes spanning multiple squares. Per-square background estimates separate strokes from similarly colored board themes; component span and area checks keep ordinary piece artwork and highlighted squares out of the mask. Matching skips the masked pixels, including a small margin for antialiasing, and estimates square backgrounds from unmasked corners. It does not paint over the screenshot or infer hidden artwork from an earlier frame.
-
-Squares with more than 45% of the matching region masked are rejected, alongside the existing absolute-error and ambiguity checks. If a detected annotation leaves the theme match uncertain, the unmasked ONNX classifier cannot override that rejection. Very faint strokes, short marks confined to one square, and heavily overlapping arrows may still require clearing annotations. Regression tests cover the supplied Band Class planning-arrow screenshot at three scales, four annotation colors on a similarly colored board, straight/diagonal/knight arrows, multiple arrows, both orientations, annotation removal, real moves beneath persistent annotations, and heavy-occlusion rejection.
-
-The bundled pack covers 69 distinguishable 2D sets. See [theme coverage and refresh instructions](../assets/themes/README.md) for sources, exclusions, and the full synthetic test suite. Ordinary startup and recognition do not download images or contact Chess.com.
-
-## Capture, local engine, and cache
-
-Screen images are processed in memory and are not saved during normal use. No screenshots or positions leave the PC. `EngineService` sends FEN positions through redirected stdin to one hidden Stockfish 19 process using UCI, then reads `info` and `bestmove` from stdout. The process is reused, has below-normal priority, uses 1–2 threads, a 128 MiB hash table and MultiPV 1. Total engine memory is higher than the hash allocation.
-
-The selected depth is a target from 1 to 40. Searches use `go depth <target> movetime 500`, stopping on either limit. Each side is searched independently and sequentially, so both can take roughly one second plus startup/communication overhead. The UI reports completed PV depth. Evaluations and mate signs are converted from the UCI side-to-move perspective to White's perspective. Returned moves still pass application legality checks.
-
-The full official distribution (engine, source, license, authors and build docs) is embedded. First analysis verifies and extracts it under `%LOCALAPPDATA%\FishEyes\engines`; later process launches verify the executable. A file lock serializes installation across instances, and interrupted extraction is retried. Download URL and hashes are pinned in `assets/engine/stockfish.json`. Distribution notices and exact source access are included; see `assets/engine/README.md`.
-
-The cache is stored at `%LOCALAPPDATA%\FishEyes\analysis-cache-local-v1.json`. It does not reuse old API results. Keys include engine version/protocol revision, threads, hash, time budget, target depth and the full FEN (including side to move). Completed results survive restarts; concurrent requests share work. Transient failures back off from 15 seconds to 5 minutes.
-
-Board changes, uncertainty, depth changes and Off cancel pending analysis. Cancellation kills the process to discard stale output; the next request starts a clean process. A 15-second watchdog covers extraction, startup and protocol response. Exited engines restart automatically. Closing FishEyes kills its engine process. Tests use a real UCI child-process fixture for pipe handling, score signs, mate, timeout, crash, cancellation and process disposal; `-LocalEngine` verifies the official binary, process reuse and recovery.
-
-Screens continue updating while the engine is working. Stale results cannot replace the current arrows. FishEyes excludes its own windows from capture, with a brief hide-and-capture fallback when Windows cannot exclude them.
-
-Capture uses a single asynchronous loop: the next scan begins as soon as the previous one finishes, yielding to the UI without a fixed polling interval. Two matching recognized frames are still required before analysis, so piece animations do not immediately generate requests. Rapid Off/On toggles reuse the active loop and discard results from the previous generation. Engine requests remain serialized and deduplicated; error retry backoff is independent of screen scanning.
-
-Both overlay windows reassert their topmost position on foreground-window changes, with a 750ms fallback check. This uses `SetWindowPos` without activation, movement, resizing, or showing hidden windows. The panel stays above its arrow layer, including while analysis is paused. The GUI test verifies recovery above another topmost window and preservation of foreground keyboard focus.
-
-## Limitations
-
-- Requires an axis-aligned 2D board, entirely visible on one monitor. If multiple boards are visible, the largest confidently recognized board is selected.
-- Unfamiliar piece themes, low contrast, animations, or very small boards can prevent recognition. Low-confidence and invalid positions are skipped.
-- Orientation is inferred from piece placement and maintained across nearby positions. Starting directly in an unusual endgame may infer it incorrectly.
-- Castling and en passant rights cannot be established from screenshots and are assumed unavailable. Repetition and the fifty-move rule are not tracked.
-- Capture speed depends on board recognition and screen size. Continuous scanning may use more CPU than fixed-interval polling.
-
-## Dependencies and licensing
-
-FishEyes uses .NET / Windows Forms, ONNX Runtime, OpenCvSharp / OpenCV, and the [chessvision recognition model](https://huggingface.co/harshitpawar64/chessvision) by Harshit Pawar. See [third-party notices](../licenses/README.txt) and [model information](../assets/models/README.md). Stockfish 19 is bundled as an unmodified separate UCI executable under GPLv3, with the exact upstream source distribution and license.
-
-No license has been selected for the original FishEyes application code. The files under `licenses/` describe third-party components and do not license the application as a whole.
+See [third-party notices](../licenses/README.txt) for model, artwork, libraries and Stockfish credits. No license has been selected for the original application code.

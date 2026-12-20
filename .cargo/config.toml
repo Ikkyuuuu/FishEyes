@@ -1,0 +1,3 @@
+# GNU gcc.exe can reject project paths outside the Windows ANSI code page.
+[target.x86_64-pc-windows-gnu]
+rustflags = ["-C", "linker=rust-lld", "-C", "linker-flavor=ld.lld", "-C", "link-self-contained=yes"]

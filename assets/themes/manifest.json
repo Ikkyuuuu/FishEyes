@@ -1,7 +1,143 @@
 {
   "catalog": "https://www.chess.com/rpc/chesscom.themes.v2.ThemesService/ListAllThemeElements",
-  "retrieved": "2026-09-24",
+  "retrieved": "2026-12-20",
   "sets": [
+    {
+      "id": "9e491068-e4f9-11f1-9f24-c5773b9b2275",
+      "name": "Endgame Heroes",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/zsao7/150/wp.png",
+          "sha256": "078100bd3e65c8e235a5e60a59fa38cd8193eb9885576920d04c4bcfffc03be0"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/zsao7/150/wn.png",
+          "sha256": "e00eb2430d94f9ff21ea15ea43d5f40805a1e9fc633b7e4708ca6913d1185a65"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/zsao7/150/wb.png",
+          "sha256": "10b370b04849ae626580221e3232ee6a77f393dd5cd496da2b139ea1d35fba78"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/zsao7/150/wr.png",
+          "sha256": "d011a616724a4bacb502c0fc20cd4efa1e40836ee79849065f6c2d9bd98a26ba"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/zsao7/150/wq.png",
+          "sha256": "3024b7b1fb47bd78dccf0211f7a7de7f8278fdd2803c1a1c63b2d69c92489f18"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/zsao7/150/wk.png",
+          "sha256": "6ebc99b0b4a1202b567ea1d41e2764f20ddf972eb44047c185d278743ced4b1c"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/zsao7/150/bp.png",
+          "sha256": "b0ac8c5ce7213e2c73ce4cd10c5ad5f050816d9947f63f3e47512190412f335e"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/zsao7/150/bn.png",
+          "sha256": "c4f686bdd3f43d18db1a95a6ab9c25c83bc2955f2a33eb68ad3554d9f09cf980"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/zsao7/150/bb.png",
+          "sha256": "6d30137c18b6df9bb933b7945cb90896d751d51052e53d854f36877788f51363"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/zsao7/150/br.png",
+          "sha256": "908bc8101442f926cfc735b2c780a8daed2f57e405be7a493ea59f7d732be167"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/zsao7/150/bq.png",
+          "sha256": "a231b43bf30001ae250632357e9ceac5d7362d0bc9ba6d3a7e4fc85411a31553"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/zsao7/150/bk.png",
+          "sha256": "f1b54335f11bd708b50a06bd1ff20e53ba92832a8cf906963e7c93a46484b7e6"
+        }
+      ]
+    },
+    {
+      "id": "4f678048-cd47-11f1-94ee-1f0c7db2ba22",
+      "name": "Grand Chess Auto",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/nw662/150/wp.png",
+          "sha256": "42d47c1e63c88b2bc3583c4479c52dfa36cce23db48d1c285b9e76e8143b276e"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/nw662/150/wn.png",
+          "sha256": "9df4368eb7e505d3e4668de0c0befab9d1cbd47d5d6e4c36e920853c8947d549"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/nw662/150/wb.png",
+          "sha256": "af06edf266b3585c2e83ee89fa19923b176b597dab59165c6a757373481da5a4"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/nw662/150/wr.png",
+          "sha256": "cdffd1d3267d9fd41b6e3cc2433b98aa2cf1cb5422c4c143f822bc84d3a6ef20"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/nw662/150/wq.png",
+          "sha256": "738ce8a2899dcae4785c3fdf7b2c03d82d7ffbb1946163cdcccb32d4c4753f2b"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/nw662/150/wk.png",
+          "sha256": "d75c3ffa39d11baa8bc76294e0b7186b691d38fa1793cc417ee303eb75112a49"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/nw662/150/bp.png",
+          "sha256": "a248a281a9154f8a3391edda971dd9c4f2e765badfb5de1959c3aa9cd8cd566b"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/nw662/150/bn.png",
+          "sha256": "e90176165a4fa662e68fa6cd86bedb524e05b24649163670f3c2942390fdb7e9"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/nw662/150/bb.png",
+          "sha256": "d4dc18cd33e6fcf40e4f8b6d3e3dbab5a8245f6d3669f59a3b5aa882a7d4bc7e"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/nw662/150/br.png",
+          "sha256": "44ed80647c724287e730a211860150d15721cc593bf41fe68c5a3dd054e756e6"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/nw662/150/bq.png",
+          "sha256": "d8f5bd9747da14bb067581c64a3848c4052de0df2334948dd972dbe1e373dc9e"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/nw662/150/bk.png",
+          "sha256": "3483cc7e09b8b241aca1d031c06ff5646d38a25f86dc748fc7a48e6b4e2d508e"
+        }
+      ]
+    },
     {
       "id": "8927fa48-b2e3-11f1-ae36-83ccd2f463a8",
       "name": "Cryptids",
@@ -3403,212 +3539,8 @@
       ]
     },
     {
-      "id": "88e9607c-6c66-11f0-991d-7f860688752f",
-      "name": "Bots - BBQ",
-      "included": true,
-      "reason": null,
-      "sources": [
-        {
-          "piece": "whitePawn",
-          "url": "https://assets-themes.chess.com/image/qz4f8/150/wp.png",
-          "sha256": "019be033c71ec4bc263355e9110076f339c3e75e7be8232603ad1826479a383c"
-        },
-        {
-          "piece": "whiteKnight",
-          "url": "https://assets-themes.chess.com/image/qz4f8/150/wn.png",
-          "sha256": "ae19af784f572fbe35e9276cf70beb933c891b375a7d9a28c3906d896e92cec0"
-        },
-        {
-          "piece": "whiteBishop",
-          "url": "https://assets-themes.chess.com/image/qz4f8/150/wb.png",
-          "sha256": "2f144c156b47753ce7a391ee28c83fc4f2bfdcf5f22b395a468dd1a0457978ed"
-        },
-        {
-          "piece": "whiteRook",
-          "url": "https://assets-themes.chess.com/image/qz4f8/150/wr.png",
-          "sha256": "99f14ced67e268e34c2519815bf6f7ccc3d2b4f7f8d9ca57c08dc18d76f960fe"
-        },
-        {
-          "piece": "whiteQueen",
-          "url": "https://assets-themes.chess.com/image/qz4f8/150/wq.png",
-          "sha256": "095f118202a61b4b5d3f79277236969e7c6ad5fdf600f32e3c76b2da4dfc2779"
-        },
-        {
-          "piece": "whiteKing",
-          "url": "https://assets-themes.chess.com/image/qz4f8/150/wk.png",
-          "sha256": "83ecfa350a2d1f372d0e7c048cf0155314cc69adab2c91920ca82be5d14c2224"
-        },
-        {
-          "piece": "blackPawn",
-          "url": "https://assets-themes.chess.com/image/qz4f8/150/bp.png",
-          "sha256": "5e4eb1e9aeb979a1fe16b602ba4ffe45cf6fe549c169e61f0fa1a5a0a4620ff5"
-        },
-        {
-          "piece": "blackKnight",
-          "url": "https://assets-themes.chess.com/image/qz4f8/150/bn.png",
-          "sha256": "2a92421e2553d8792a6143e22f0dd1361460b702121cb9f2479cf30686a3bf12"
-        },
-        {
-          "piece": "blackBishop",
-          "url": "https://assets-themes.chess.com/image/qz4f8/150/bb.png",
-          "sha256": "745fd95268ba31c7c76ac79b476b3bafa3fcb24d5dc674fab8269d1e3481705e"
-        },
-        {
-          "piece": "blackRook",
-          "url": "https://assets-themes.chess.com/image/qz4f8/150/br.png",
-          "sha256": "c75dedb4297c0d32fa522302d7aabf5e259ca4dc3771702b2c23b366908ee67a"
-        },
-        {
-          "piece": "blackQueen",
-          "url": "https://assets-themes.chess.com/image/qz4f8/150/bq.png",
-          "sha256": "26f9f18f40051983283d72d2a86101a6e693b2e04c340f07a9977dd26a343020"
-        },
-        {
-          "piece": "blackKing",
-          "url": "https://assets-themes.chess.com/image/qz4f8/150/bk.png",
-          "sha256": "424b4cf72f854a9c4a6a94b7054e3568a7643a26a7c247bab76d396921dd01a2"
-        }
-      ]
-    },
-    {
-      "id": "659749c0-543a-11f0-a54d-69391185bff6",
-      "name": "Bots - Dinosaurs",
-      "included": true,
-      "reason": null,
-      "sources": [
-        {
-          "piece": "whitePawn",
-          "url": "https://assets-themes.chess.com/image/nly9k/150/wp.png",
-          "sha256": "832fe8457fcad469eee06707b10e43b0790f6faeae71b7859754a94fa172a663"
-        },
-        {
-          "piece": "whiteKnight",
-          "url": "https://assets-themes.chess.com/image/nly9k/150/wn.png",
-          "sha256": "770bc9d037a811e772afc0adb5c4ad115e660fec386599e165b5bf2b42579d51"
-        },
-        {
-          "piece": "whiteBishop",
-          "url": "https://assets-themes.chess.com/image/nly9k/150/wb.png",
-          "sha256": "1ad745cf33ca74d6ec88b8c031c837ba8ec96cfd818827fb74662930aaf41607"
-        },
-        {
-          "piece": "whiteRook",
-          "url": "https://assets-themes.chess.com/image/nly9k/150/wr.png",
-          "sha256": "805aa7b45e5f6a2b24dce34076dfe50f9ebf0d6b8ae5890c8ca861fef2abe2ab"
-        },
-        {
-          "piece": "whiteQueen",
-          "url": "https://assets-themes.chess.com/image/nly9k/150/wq.png",
-          "sha256": "b5b4085a33ae5541a5778624d592a08f7bba447bda2b9b9df37bd5bf5644158a"
-        },
-        {
-          "piece": "whiteKing",
-          "url": "https://assets-themes.chess.com/image/nly9k/150/wk.png",
-          "sha256": "fd5f6736805cb79d3014381c599e03f0fb1ac4e38aeecaeefefe3ead517b279e"
-        },
-        {
-          "piece": "blackPawn",
-          "url": "https://assets-themes.chess.com/image/nly9k/150/bp.png",
-          "sha256": "b70db9e5593c8a047228ef6f293ad28c1f151d38b3bb4144599589367302c17c"
-        },
-        {
-          "piece": "blackKnight",
-          "url": "https://assets-themes.chess.com/image/nly9k/150/bn.png",
-          "sha256": "418f93d57d2a9f109aa446e0cd08ee3ab48aa13e6c49efcf7d169fc67ef5662e"
-        },
-        {
-          "piece": "blackBishop",
-          "url": "https://assets-themes.chess.com/image/nly9k/150/bb.png",
-          "sha256": "f72b1700c7c38e624ee7da4c37467a67eb2fdfc4614c9eee5dc261441810331d"
-        },
-        {
-          "piece": "blackRook",
-          "url": "https://assets-themes.chess.com/image/nly9k/150/br.png",
-          "sha256": "53a711834e5512c324aa0ebd093c6dbd7a87b922c07656fb5b830dff6927aaf6"
-        },
-        {
-          "piece": "blackQueen",
-          "url": "https://assets-themes.chess.com/image/nly9k/150/bq.png",
-          "sha256": "dea727334e31198c3a2f2fce58a4d8f35544e9c5ab58c1eb42f0caa4283b6262"
-        },
-        {
-          "piece": "blackKing",
-          "url": "https://assets-themes.chess.com/image/nly9k/150/bk.png",
-          "sha256": "b1517d89e5f131be10ee32de1d55c03caa902e946d3a2a6456dfd64e6ffa5762"
-        }
-      ]
-    },
-    {
-      "id": "02c11cca-7de5-11f0-b1bb-fd03c129828f",
-      "name": "Neo 2.5D Test",
-      "included": true,
-      "reason": null,
-      "sources": [
-        {
-          "piece": "whitePawn",
-          "url": "https://assets-themes.chess.com/image/qmhri/150/wp.png",
-          "sha256": "a5e9a35796cc6cdc148aed949896b4077829b2aed5b6c31019ed06268d7837cf"
-        },
-        {
-          "piece": "whiteKnight",
-          "url": "https://assets-themes.chess.com/image/qmhri/150/wn.png",
-          "sha256": "8248f97b6cbcab7c5951ddbe015bfdff034338ca207cfd29e881f57c1a9e0737"
-        },
-        {
-          "piece": "whiteBishop",
-          "url": "https://assets-themes.chess.com/image/qmhri/150/wb.png",
-          "sha256": "0cb5e87fdec726845d8a4f5b9eb869d3e8f075f62ddc39442bb1464e5b09b51a"
-        },
-        {
-          "piece": "whiteRook",
-          "url": "https://assets-themes.chess.com/image/qmhri/150/wr.png",
-          "sha256": "69640c79f066b57036d1fd43ef221fff5037552e7b8837d75213f759568208de"
-        },
-        {
-          "piece": "whiteQueen",
-          "url": "https://assets-themes.chess.com/image/qmhri/150/wq.png",
-          "sha256": "d5ef393393168790bc4b6981b6e04fdf9ecef38b70318b009cf3cb8587b54b29"
-        },
-        {
-          "piece": "whiteKing",
-          "url": "https://assets-themes.chess.com/image/qmhri/150/wk.png",
-          "sha256": "f1d733f7204df70d092da3f1cc6fd2dddea5b39ce07fba39984bca9aa238d6fb"
-        },
-        {
-          "piece": "blackPawn",
-          "url": "https://assets-themes.chess.com/image/qmhri/150/bp.png",
-          "sha256": "62b95923d7fd86406109e8f0d76e7f48d71351927b54c9b47a013c5c9e47c71d"
-        },
-        {
-          "piece": "blackKnight",
-          "url": "https://assets-themes.chess.com/image/qmhri/150/bn.png",
-          "sha256": "af8e771d9791fa72874ccd7187b0bcf1e2f02c49aed2dffc6321128df6942f26"
-        },
-        {
-          "piece": "blackBishop",
-          "url": "https://assets-themes.chess.com/image/qmhri/150/bb.png",
-          "sha256": "8546ea40f83211fcc0da769fc4b85bcb36724aa9b4a7f9c335dd43a4c956edcf"
-        },
-        {
-          "piece": "blackRook",
-          "url": "https://assets-themes.chess.com/image/qmhri/150/br.png",
-          "sha256": "6d928747ffbbb92270cb012d4cb88221013f1f93c43af736641280eb9e86d325"
-        },
-        {
-          "piece": "blackQueen",
-          "url": "https://assets-themes.chess.com/image/qmhri/150/bq.png",
-          "sha256": "9b1592147afd0283f883da66f3bd0b05e00542b630dae4fb1aaefcac19bee009"
-        },
-        {
-          "piece": "blackKing",
-          "url": "https://assets-themes.chess.com/image/qmhri/150/bk.png",
-          "sha256": "729c94354b6ca07346d964017b9c18dc29597194b1e4ed561605060ebed02b3e"
-        }
-      ]
-    },
-    {
       "id": "70c68302-182b-11ef-90b2-01f2c058ab65",
-      "name": "Sports - American Football",
+      "name": "American Football",
       "included": true,
       "reason": null,
       "sources": [
@@ -3675,620 +3607,76 @@
       ]
     },
     {
-      "id": "fd3f4118-8411-11f0-9b11-37aedcfa9a9a",
-      "name": "Bots - Chess Pieces",
+      "id": "d773b504-1d06-11ef-9072-77b473350f38",
+      "name": "Summer",
       "included": true,
       "reason": null,
       "sources": [
         {
           "piece": "whitePawn",
-          "url": "https://assets-themes.chess.com/image/uzhe8/150/wp.png",
-          "sha256": "25734f91224b4db122bc58a043600ad700ba1f99675a98e60da57c3d2b0722f9"
+          "url": "https://assets-themes.chess.com/image/3zi4f/150/wp.png",
+          "sha256": "4a6a620684ef2fef719ad78b65014e300cf8937823220c4b61941e3129fd3d13"
         },
         {
           "piece": "whiteKnight",
-          "url": "https://assets-themes.chess.com/image/uzhe8/150/wn.png",
-          "sha256": "0a73ea78c082aab4bd4e1a10ef1420036710644149bfc61bf9d82e542bee7b86"
+          "url": "https://assets-themes.chess.com/image/3zi4f/150/wn.png",
+          "sha256": "e519af80b77846a3389a3e43894bd9946746eaa9cdb15483dd137a0ccfa545e2"
         },
         {
           "piece": "whiteBishop",
-          "url": "https://assets-themes.chess.com/image/uzhe8/150/wb.png",
-          "sha256": "fb467ccc56b7928db710d6f2597adb5622fdc50b44b4dc39b93182a132692954"
+          "url": "https://assets-themes.chess.com/image/3zi4f/150/wb.png",
+          "sha256": "080cb236dc1f8cc414dedf75651c45faf7012763a9952e671035427e551f9dcc"
         },
         {
           "piece": "whiteRook",
-          "url": "https://assets-themes.chess.com/image/uzhe8/150/wr.png",
-          "sha256": "c9b9e92afe4769e59d2001058f05533c380a2dcd9b2fb122f9613aaa98698cda"
+          "url": "https://assets-themes.chess.com/image/3zi4f/150/wr.png",
+          "sha256": "c3014d55d044431c5905cf299232f9c8705c7942d09230d65b80f1c0709a8229"
         },
         {
           "piece": "whiteQueen",
-          "url": "https://assets-themes.chess.com/image/uzhe8/150/wq.png",
-          "sha256": "59146fc8b7bc8ca588bdc012793a907df5634402dbf828ccaeec165c969ef7e6"
+          "url": "https://assets-themes.chess.com/image/3zi4f/150/wq.png",
+          "sha256": "03af2a171b9c80e5cebe7cd8a3af9e7b58c0a34f30283506330b307f80f9215d"
         },
         {
           "piece": "whiteKing",
-          "url": "https://assets-themes.chess.com/image/uzhe8/150/wk.png",
-          "sha256": "00409ae895e4cf7f98a54c0af3cb5948862bb6a6d92fcfdcf95f9791ab1c9e90"
+          "url": "https://assets-themes.chess.com/image/3zi4f/150/wk.png",
+          "sha256": "5b08f3e82459ffb0310fca82a4e18a3f2fe9a1d1eeae7c8d9edaf58edff6c389"
         },
         {
           "piece": "blackPawn",
-          "url": "https://assets-themes.chess.com/image/uzhe8/150/bp.png",
-          "sha256": "ec25d2b7c0106387fb1b41b183a47d878c748304553ffd106900b79bc7a2a364"
+          "url": "https://assets-themes.chess.com/image/3zi4f/150/bp.png",
+          "sha256": "18bef0e5fb21036b0446ec97cbee03c1d771c3160b84da88964e18d09eae8c31"
         },
         {
           "piece": "blackKnight",
-          "url": "https://assets-themes.chess.com/image/uzhe8/150/bn.png",
-          "sha256": "a855cbc80c909f20a8b748a39f46346c938e327c9eacaf9702abb93fa8fda7cf"
+          "url": "https://assets-themes.chess.com/image/3zi4f/150/bn.png",
+          "sha256": "a2f73fe68192d5dca883c3a98efff5392ff87b473ff397c30dbac9b8c8650781"
         },
         {
           "piece": "blackBishop",
-          "url": "https://assets-themes.chess.com/image/uzhe8/150/bb.png",
-          "sha256": "c0a7c8d79ddc1f22f907e34566c3a567764737e92d53abfd3e50ffaa5e44bc40"
+          "url": "https://assets-themes.chess.com/image/3zi4f/150/bb.png",
+          "sha256": "55e39a74c49471fd7b7bc946eccfc9e3a6625830b3714ff209568bf16817ad31"
         },
         {
           "piece": "blackRook",
-          "url": "https://assets-themes.chess.com/image/uzhe8/150/br.png",
-          "sha256": "847fb2ddbe19df1c21680088984e094640569502658f67cd004acf01055786e5"
+          "url": "https://assets-themes.chess.com/image/3zi4f/150/br.png",
+          "sha256": "8d40abf94ec5c29ab587d7039e9a09677bc6444c82a8675752764e30de2a0649"
         },
         {
           "piece": "blackQueen",
-          "url": "https://assets-themes.chess.com/image/uzhe8/150/bq.png",
-          "sha256": "6dff83a81099ca15534ffb8c379acb768e78c12c463353c56fe51952f9bc377e"
+          "url": "https://assets-themes.chess.com/image/3zi4f/150/bq.png",
+          "sha256": "9ee35d9e454c27d6ec5649e9655054c88b05d041c0a075711d9a9e076f193b00"
         },
         {
           "piece": "blackKing",
-          "url": "https://assets-themes.chess.com/image/uzhe8/150/bk.png",
-          "sha256": "2968b5d78215e38e7f28609084e71cc1065905923998a5a0117974bf65ed99d0"
-        }
-      ]
-    },
-    {
-      "id": "18a315e6-97f5-11f0-a292-69b082148c3b",
-      "name": "Bots - Halloween",
-      "included": true,
-      "reason": null,
-      "sources": [
-        {
-          "piece": "whitePawn",
-          "url": "https://assets-themes.chess.com/image/c527p/150/wp.png",
-          "sha256": "133ec3a06b82ea2fd3691ab637c0b2401a247b7e65be200f6845a864e5d7b7fc"
-        },
-        {
-          "piece": "whiteKnight",
-          "url": "https://assets-themes.chess.com/image/c527p/150/wn.png",
-          "sha256": "aed036fdf23a44dff70282c59fbd993d8703b8f2448aa13511f7294b1bccbedb"
-        },
-        {
-          "piece": "whiteBishop",
-          "url": "https://assets-themes.chess.com/image/c527p/150/wb.png",
-          "sha256": "bf3e8e6925a1c394859fd5fa0fcb2b508efb184a02cdc2fd535068b41b95e0c7"
-        },
-        {
-          "piece": "whiteRook",
-          "url": "https://assets-themes.chess.com/image/c527p/150/wr.png",
-          "sha256": "59bd15869177a056fd502ad98cea102337f8db8beed6306dccb054932d3c855d"
-        },
-        {
-          "piece": "whiteQueen",
-          "url": "https://assets-themes.chess.com/image/c527p/150/wq.png",
-          "sha256": "6d2cb8a5128df703706a89f06935a86b2c4bef424c81f78d45fb2d27ac61d55d"
-        },
-        {
-          "piece": "whiteKing",
-          "url": "https://assets-themes.chess.com/image/c527p/150/wk.png",
-          "sha256": "2437cb77a3ce0f55b0757610c5590ca6725dbc7e5d0142cdc0bebab9a25b0835"
-        },
-        {
-          "piece": "blackPawn",
-          "url": "https://assets-themes.chess.com/image/c527p/150/bp.png",
-          "sha256": "d04edb5955004ded335228bd78a159b57776c508c632e8dc0070f1845489d12c"
-        },
-        {
-          "piece": "blackKnight",
-          "url": "https://assets-themes.chess.com/image/c527p/150/bn.png",
-          "sha256": "4da2ef2bff82a29ddf68ec100e9c12b8ff856db0323bab9907e63d7d961e4376"
-        },
-        {
-          "piece": "blackBishop",
-          "url": "https://assets-themes.chess.com/image/c527p/150/bb.png",
-          "sha256": "1b2f8cd9c557ac4d6173c627f08358b238623de40e6dd3aaf35d8897095d14eb"
-        },
-        {
-          "piece": "blackRook",
-          "url": "https://assets-themes.chess.com/image/c527p/150/br.png",
-          "sha256": "54277ee51a678dbfb5f61958ddb445b1d13350e07bd100996c2091f94adfc688"
-        },
-        {
-          "piece": "blackQueen",
-          "url": "https://assets-themes.chess.com/image/c527p/150/bq.png",
-          "sha256": "d3c1b55f2b207c7ca2b99b6985538367c952108fcb54d3f20693f26a4e637412"
-        },
-        {
-          "piece": "blackKing",
-          "url": "https://assets-themes.chess.com/image/c527p/150/bk.png",
-          "sha256": "b9422bb470d5d9e99a2998349e72d7b8074aab29de603f5fe9763c9afa203a30"
-        }
-      ]
-    },
-    {
-      "id": "cfee9d4e-a900-11f0-8cf1-7b03de025275",
-      "name": "Bots - RuneScape",
-      "included": true,
-      "reason": null,
-      "sources": [
-        {
-          "piece": "whitePawn",
-          "url": "https://assets-themes.chess.com/image/oplnf/150/wp.png",
-          "sha256": "08448e3c440993654fc202429c90b4ba29273c902c00d6620ed1c27a3bc560b1"
-        },
-        {
-          "piece": "whiteKnight",
-          "url": "https://assets-themes.chess.com/image/oplnf/150/wn.png",
-          "sha256": "65d3fa2e6927ee7b57ac69f2242932f50026eba478bd5c1f4975fdc4a9c28919"
-        },
-        {
-          "piece": "whiteBishop",
-          "url": "https://assets-themes.chess.com/image/oplnf/150/wb.png",
-          "sha256": "c75c1efabec943d5bf6734fd88ec3a13ab9393bbf5ae7f75664eb08c7eb65532"
-        },
-        {
-          "piece": "whiteRook",
-          "url": "https://assets-themes.chess.com/image/oplnf/150/wr.png",
-          "sha256": "38ef6886ae75931c77ad55837a5712375647300ad3b4ccc0dab27142cba81c35"
-        },
-        {
-          "piece": "whiteQueen",
-          "url": "https://assets-themes.chess.com/image/oplnf/150/wq.png",
-          "sha256": "01ce517eae7c540e69aa03fa8f80f0999ed8b8de2e361b57eb22621f47b5663a"
-        },
-        {
-          "piece": "whiteKing",
-          "url": "https://assets-themes.chess.com/image/oplnf/150/wk.png",
-          "sha256": "a55799ec72121cfbfd4a1b6be16b1d0514cd440860c5dd0dc8c4b93907f09b89"
-        },
-        {
-          "piece": "blackPawn",
-          "url": "https://assets-themes.chess.com/image/oplnf/150/bp.png",
-          "sha256": "1edb77303fe6149d5fd32e7cec53b1a847d5ad0c71ecaa416fb8f061b2269461"
-        },
-        {
-          "piece": "blackKnight",
-          "url": "https://assets-themes.chess.com/image/oplnf/150/bn.png",
-          "sha256": "c112e4befbf5d4e41f5e547e7bbfd583a66c8f8277b9893732d8c8edc0a21a0b"
-        },
-        {
-          "piece": "blackBishop",
-          "url": "https://assets-themes.chess.com/image/oplnf/150/bb.png",
-          "sha256": "93fcd7ba246e842d2031ceb7436d03f5770db833a2d9599f24579c0440e5f333"
-        },
-        {
-          "piece": "blackRook",
-          "url": "https://assets-themes.chess.com/image/oplnf/150/br.png",
-          "sha256": "b6ad6d1658b8fce72d5cd25c55f9da5ee5e4a5c46b3d072164a69ebafc5fcfd1"
-        },
-        {
-          "piece": "blackQueen",
-          "url": "https://assets-themes.chess.com/image/oplnf/150/bq.png",
-          "sha256": "f9fa296a9764d900727420946a43458e0ba8e413390f364c0b80efcfffd6dc31"
-        },
-        {
-          "piece": "blackKing",
-          "url": "https://assets-themes.chess.com/image/oplnf/150/bk.png",
-          "sha256": "7c3e4f48244ce857785db3dc4ab7465a3ca85ee1c64b007aca43fb711f7bc581"
-        }
-      ]
-    },
-    {
-      "id": "bd1dd974-cc72-11f0-9610-5b918066a5d2",
-      "name": "Bots - Holiday",
-      "included": true,
-      "reason": null,
-      "sources": [
-        {
-          "piece": "whitePawn",
-          "url": "https://assets-themes.chess.com/image/uc4sd/150/wp.png",
-          "sha256": "3de4b4aa2a66784a531c00daa201a19acfbb405dca976833d0595a59a0bebda7"
-        },
-        {
-          "piece": "whiteKnight",
-          "url": "https://assets-themes.chess.com/image/uc4sd/150/wn.png",
-          "sha256": "4a335a67d8123ca7ebdf624edf73bc55be7f6719b59e46aef396063a9b8d0b6b"
-        },
-        {
-          "piece": "whiteBishop",
-          "url": "https://assets-themes.chess.com/image/uc4sd/150/wb.png",
-          "sha256": "6525ea977a9ece34b2424768aac1b186f8532efe6cd05d0bdc2e402d62bf09ba"
-        },
-        {
-          "piece": "whiteRook",
-          "url": "https://assets-themes.chess.com/image/uc4sd/150/wr.png",
-          "sha256": "55f97707b1ccdb280a68147e9532d322b1f3cb50395014c065206a9560351d34"
-        },
-        {
-          "piece": "whiteQueen",
-          "url": "https://assets-themes.chess.com/image/uc4sd/150/wq.png",
-          "sha256": "95be548fa652f284af0403e5ad0154942e3a6c9ff564d53275496d92e27905dc"
-        },
-        {
-          "piece": "whiteKing",
-          "url": "https://assets-themes.chess.com/image/uc4sd/150/wk.png",
-          "sha256": "815c7f85cc3fe8c560d5f750df3aa736384fc598ed799b39d366a16ffa9d86b1"
-        },
-        {
-          "piece": "blackPawn",
-          "url": "https://assets-themes.chess.com/image/uc4sd/150/bp.png",
-          "sha256": "e28b75e0d0facc96fedd158e15731216482923f9d54f92c464e278929efa3700"
-        },
-        {
-          "piece": "blackKnight",
-          "url": "https://assets-themes.chess.com/image/uc4sd/150/bn.png",
-          "sha256": "d729780ebcff9566e9dfea2f372ed540969f58565c39cf28f91a4fc499e1003f"
-        },
-        {
-          "piece": "blackBishop",
-          "url": "https://assets-themes.chess.com/image/uc4sd/150/bb.png",
-          "sha256": "b2cc206be6dc1278a3bf301e4a2ac49612ed5e5267689536dd9521a2f9d116c3"
-        },
-        {
-          "piece": "blackRook",
-          "url": "https://assets-themes.chess.com/image/uc4sd/150/br.png",
-          "sha256": "55be6bc6e50fcdaa83fb35b1c170d14a8b41deb30dc6c5d8a77c76ee5f020dae"
-        },
-        {
-          "piece": "blackQueen",
-          "url": "https://assets-themes.chess.com/image/uc4sd/150/bq.png",
-          "sha256": "31ef59658a782f503fe54764c8815cda32d0f68f9feba25a30fb46169e75db11"
-        },
-        {
-          "piece": "blackKing",
-          "url": "https://assets-themes.chess.com/image/uc4sd/150/bk.png",
-          "sha256": "436f6197614daf4a95105132e03760fdbfaa4ff184ef1dcd2f0452a4ee250b14"
-        }
-      ]
-    },
-    {
-      "id": "d88d3858-fb93-11f0-9806-c3eeb83d7226",
-      "name": "Bots - Winter Athletes",
-      "included": true,
-      "reason": null,
-      "sources": [
-        {
-          "piece": "whitePawn",
-          "url": "https://assets-themes.chess.com/image/rdm8q/150/wp.png",
-          "sha256": "9a288d610b27c154bb73134b9e6809b8ea31aac2e603b0fd7711fc587a7c574a"
-        },
-        {
-          "piece": "whiteKnight",
-          "url": "https://assets-themes.chess.com/image/rdm8q/150/wn.png",
-          "sha256": "75f522e676f830f13adfac62372877c2187d8d2ec2131e46a768b6d65f6fcb73"
-        },
-        {
-          "piece": "whiteBishop",
-          "url": "https://assets-themes.chess.com/image/rdm8q/150/wb.png",
-          "sha256": "029f201a64c5b7720cdc12225543e4164fbeeb5b3aad2143d7e8aad53d55c644"
-        },
-        {
-          "piece": "whiteRook",
-          "url": "https://assets-themes.chess.com/image/rdm8q/150/wr.png",
-          "sha256": "6c2f0a9e648907eb18635d3adf1e03210107a31f48f45f6e440690436e699839"
-        },
-        {
-          "piece": "whiteQueen",
-          "url": "https://assets-themes.chess.com/image/rdm8q/150/wq.png",
-          "sha256": "fe882235723c96a11a0871aea41c8ffc14e4151cd17721fd5b424c517fafad89"
-        },
-        {
-          "piece": "whiteKing",
-          "url": "https://assets-themes.chess.com/image/rdm8q/150/wk.png",
-          "sha256": "95d6958d7dc8244b88f0c096917e02c31da1e1dfee6cc9340cd14c841f033413"
-        },
-        {
-          "piece": "blackPawn",
-          "url": "https://assets-themes.chess.com/image/rdm8q/150/bp.png",
-          "sha256": "b551395e87e5a4ec1bef707784a248a8c50f9a112e3af6ba7ce07b0a8dd144a5"
-        },
-        {
-          "piece": "blackKnight",
-          "url": "https://assets-themes.chess.com/image/rdm8q/150/bn.png",
-          "sha256": "f9c443998776ffa8c706123e7f6db768a2bebc7c8ea72e94bb4aee303b906dff"
-        },
-        {
-          "piece": "blackBishop",
-          "url": "https://assets-themes.chess.com/image/rdm8q/150/bb.png",
-          "sha256": "5204b288420b15f8e958ff90b7b352613c90a8658be8f188b0c547d91e765522"
-        },
-        {
-          "piece": "blackRook",
-          "url": "https://assets-themes.chess.com/image/rdm8q/150/br.png",
-          "sha256": "3f1e578077ef9ee0c70d15cae799960bb5600e3e1f7145c32a3d1ee0e88bd341"
-        },
-        {
-          "piece": "blackQueen",
-          "url": "https://assets-themes.chess.com/image/rdm8q/150/bq.png",
-          "sha256": "86aa1384e6da5149b9f762638a8fafaf9a4c274e7291dfdf3058520642045b7f"
-        },
-        {
-          "piece": "blackKing",
-          "url": "https://assets-themes.chess.com/image/rdm8q/150/bk.png",
-          "sha256": "9b34267953e2d2f6c8a4094bfd259a864d6174031257259f3cd6422efc8ab755"
-        }
-      ]
-    },
-    {
-      "id": "3d2b9fac-01c5-11f1-857a-7d820343e731",
-      "name": "Bots - War is over",
-      "included": false,
-      "reason": "Duplicate piece artwork",
-      "sources": [
-        {
-          "piece": "whitePawn",
-          "url": "https://assets-themes.chess.com/image/4b7r9/150/wp.png",
-          "sha256": "0237c75308e3e06fab4661652a0ad3f9cacce057fa8e2d4a4593fc374e2c4e69"
-        },
-        {
-          "piece": "whiteKnight",
-          "url": "https://assets-themes.chess.com/image/4b7r9/150/wn.png",
-          "sha256": "fd7cfcb3b89d7a769c8f349ba204f5b06e9e349df3ede30bad79746b66822f3c"
-        },
-        {
-          "piece": "whiteBishop",
-          "url": "https://assets-themes.chess.com/image/4b7r9/150/wb.png",
-          "sha256": "9881cb702bf202b008c8de39d3e5e31954d38f7d0c08dc2c61078d69a93036b3"
-        },
-        {
-          "piece": "whiteRook",
-          "url": "https://assets-themes.chess.com/image/4b7r9/150/wr.png",
-          "sha256": "909725e58b727a94a5940419db20b1c5aa1f612681ec73f50a7f4cd523681b7f"
-        },
-        {
-          "piece": "whiteQueen",
-          "url": "https://assets-themes.chess.com/image/4b7r9/150/wq.png",
-          "sha256": "b58b5bfef9c301b6ec85d60b31915581adaaf196ae0b4ba208045e00224ab45a"
-        },
-        {
-          "piece": "whiteKing",
-          "url": "https://assets-themes.chess.com/image/4b7r9/150/wk.png",
-          "sha256": "adfeacb8344ddf2c5fb745c42b4fc33ad9b907a84f77ebc8de5a96d6dd4a5d9f"
-        },
-        {
-          "piece": "blackPawn",
-          "url": "https://assets-themes.chess.com/image/4b7r9/150/bp.png",
-          "sha256": "0237c75308e3e06fab4661652a0ad3f9cacce057fa8e2d4a4593fc374e2c4e69"
-        },
-        {
-          "piece": "blackKnight",
-          "url": "https://assets-themes.chess.com/image/4b7r9/150/bn.png",
-          "sha256": "fd7cfcb3b89d7a769c8f349ba204f5b06e9e349df3ede30bad79746b66822f3c"
-        },
-        {
-          "piece": "blackBishop",
-          "url": "https://assets-themes.chess.com/image/4b7r9/150/bb.png",
-          "sha256": "9881cb702bf202b008c8de39d3e5e31954d38f7d0c08dc2c61078d69a93036b3"
-        },
-        {
-          "piece": "blackRook",
-          "url": "https://assets-themes.chess.com/image/4b7r9/150/br.png",
-          "sha256": "909725e58b727a94a5940419db20b1c5aa1f612681ec73f50a7f4cd523681b7f"
-        },
-        {
-          "piece": "blackQueen",
-          "url": "https://assets-themes.chess.com/image/4b7r9/150/bq.png",
-          "sha256": "b58b5bfef9c301b6ec85d60b31915581adaaf196ae0b4ba208045e00224ab45a"
-        },
-        {
-          "piece": "blackKing",
-          "url": "https://assets-themes.chess.com/image/4b7r9/150/bk.png",
-          "sha256": "adfeacb8344ddf2c5fb745c42b4fc33ad9b907a84f77ebc8de5a96d6dd4a5d9f"
-        }
-      ]
-    },
-    {
-      "id": "40a287ce-1564-11f1-9b28-b18f564cf26e",
-      "name": "Bots - KPop",
-      "included": true,
-      "reason": null,
-      "sources": [
-        {
-          "piece": "whitePawn",
-          "url": "https://assets-themes.chess.com/image/go4fk/150/wp.png",
-          "sha256": "f168c7b0dfca4e2da8685fd687731beb89d505d920cbd34584bceca31cd02b71"
-        },
-        {
-          "piece": "whiteKnight",
-          "url": "https://assets-themes.chess.com/image/go4fk/150/wn.png",
-          "sha256": "79757ae4481cb23b558d2dc3ade52095fdd087ec45e18dbcb9dfe66f67e83bb0"
-        },
-        {
-          "piece": "whiteBishop",
-          "url": "https://assets-themes.chess.com/image/go4fk/150/wb.png",
-          "sha256": "7ceb277047f7eabffab99f9b9e808bfc5e0a90ab37b9e9f6f93ae2da57d32747"
-        },
-        {
-          "piece": "whiteRook",
-          "url": "https://assets-themes.chess.com/image/go4fk/150/wr.png",
-          "sha256": "b3648ae6f1a72add26ea0af69ad82d262ba5d5e4ea98fd9fc16ab61ad673ceb4"
-        },
-        {
-          "piece": "whiteQueen",
-          "url": "https://assets-themes.chess.com/image/go4fk/150/wq.png",
-          "sha256": "2c131b99a277da6a874a780f3b126970bee6da2043b6ca2b3260f920a5cf24c9"
-        },
-        {
-          "piece": "whiteKing",
-          "url": "https://assets-themes.chess.com/image/go4fk/150/wk.png",
-          "sha256": "fbcfab1b9dabf8dbcfcb03eb3864366f5dd8ad0efd824eb345084acfa4906579"
-        },
-        {
-          "piece": "blackPawn",
-          "url": "https://assets-themes.chess.com/image/go4fk/150/bp.png",
-          "sha256": "5e9b7b6bad0882472a830063baf6be34372d5449cbb297ac2d5582694b8e38bf"
-        },
-        {
-          "piece": "blackKnight",
-          "url": "https://assets-themes.chess.com/image/go4fk/150/bn.png",
-          "sha256": "2512b719a86521be488394502df83d7eec5850688dcced09486442e587e40c82"
-        },
-        {
-          "piece": "blackBishop",
-          "url": "https://assets-themes.chess.com/image/go4fk/150/bb.png",
-          "sha256": "3a88ff45a8141734c4c1fc9dfa7ba141f7bef3e047f7a421bc3946f327e7ddc8"
-        },
-        {
-          "piece": "blackRook",
-          "url": "https://assets-themes.chess.com/image/go4fk/150/br.png",
-          "sha256": "7331e908dbe2d468dd400edc648f2733d16d522604e4c7b3bb331287fb950371"
-        },
-        {
-          "piece": "blackQueen",
-          "url": "https://assets-themes.chess.com/image/go4fk/150/bq.png",
-          "sha256": "4711f361397685b703223c37bcc520858b41737c6b457aae9a05bf38aa5ce15e"
-        },
-        {
-          "piece": "blackKing",
-          "url": "https://assets-themes.chess.com/image/go4fk/150/bk.png",
-          "sha256": "bd1dfcd935af6378a7ca661f93f6d21b989da1d172bf203f28ee57c5accaf3a3"
-        }
-      ]
-    },
-    {
-      "id": "100e06ec-22c0-11f1-a31d-8f851b449445",
-      "name": "Bots - Circus",
-      "included": true,
-      "reason": null,
-      "sources": [
-        {
-          "piece": "whitePawn",
-          "url": "https://assets-themes.chess.com/image/pxaxj/150/wp.png",
-          "sha256": "fbeb1860ea215d2ebd6b3a3617a98e515153b6fd6534ccd54a5ad527cfcf53d9"
-        },
-        {
-          "piece": "whiteKnight",
-          "url": "https://assets-themes.chess.com/image/pxaxj/150/wn.png",
-          "sha256": "a65d2f683e3cf6d00a523db33af018aa6cc0e350f58fe1862ce4eef79540a3a0"
-        },
-        {
-          "piece": "whiteBishop",
-          "url": "https://assets-themes.chess.com/image/pxaxj/150/wb.png",
-          "sha256": "d41d4de9f350b4746c7f8f3f41aa4e8fef099fa12c052bcc72584b32eae57e00"
-        },
-        {
-          "piece": "whiteRook",
-          "url": "https://assets-themes.chess.com/image/pxaxj/150/wr.png",
-          "sha256": "aaecde9ad3f88d7961465cdd90308c291340e5a2725314a79166b7eee0a01f94"
-        },
-        {
-          "piece": "whiteQueen",
-          "url": "https://assets-themes.chess.com/image/pxaxj/150/wq.png",
-          "sha256": "0309c5ec5460c6c31bd8faa17504bf928da9846c5937b9eecc72831587cca4be"
-        },
-        {
-          "piece": "whiteKing",
-          "url": "https://assets-themes.chess.com/image/pxaxj/150/wk.png",
-          "sha256": "550f6fef496b792524fd46512b3843fdfdc6e549857c18eabfdf29202a45d9e9"
-        },
-        {
-          "piece": "blackPawn",
-          "url": "https://assets-themes.chess.com/image/pxaxj/150/bp.png",
-          "sha256": "7abf2e19433096a18ca0833f51ad2594fd60533fcf53e066b755abd5cbd2abaa"
-        },
-        {
-          "piece": "blackKnight",
-          "url": "https://assets-themes.chess.com/image/pxaxj/150/bn.png",
-          "sha256": "b208a8d037d57da780e328966b45a5752cc92e90de0050dc8a2205a8632d42f8"
-        },
-        {
-          "piece": "blackBishop",
-          "url": "https://assets-themes.chess.com/image/pxaxj/150/bb.png",
-          "sha256": "3778e02e69ad9e8c5662aed2f74a5dfe666e0b423c8a1b1ae3049eb26a12fd88"
-        },
-        {
-          "piece": "blackRook",
-          "url": "https://assets-themes.chess.com/image/pxaxj/150/br.png",
-          "sha256": "efebdfdd70a547a91169d05f26398f87382cc7afdcbba20babd5a448c15efd79"
-        },
-        {
-          "piece": "blackQueen",
-          "url": "https://assets-themes.chess.com/image/pxaxj/150/bq.png",
-          "sha256": "7fd7854ef0464bc530781886c4f432feff78468089333ea0ec6d337414bc65c3"
-        },
-        {
-          "piece": "blackKing",
-          "url": "https://assets-themes.chess.com/image/pxaxj/150/bk.png",
-          "sha256": "3aaf9e1c23e9b4d07932fcbe7d40d20a5721c3e4f0dc2fa5efcc12e51226b50a"
-        }
-      ]
-    },
-    {
-      "id": "1f4f96b6-0c2d-11f0-8f78-a916695d501c",
-      "name": "Bots - Earth Day",
-      "included": true,
-      "reason": null,
-      "sources": [
-        {
-          "piece": "whitePawn",
-          "url": "https://assets-themes.chess.com/image/2ftt9/150/wp.png",
-          "sha256": "c4aacbbd5827d892ff4ca0ff2d0d0a00b857ce76642efb0e9a7a160116fd8589"
-        },
-        {
-          "piece": "whiteKnight",
-          "url": "https://assets-themes.chess.com/image/2ftt9/150/wn.png",
-          "sha256": "d23b85ffaf28b1892d515e09c4bd9f76fa9ea33a3b20878d5508d915bb402477"
-        },
-        {
-          "piece": "whiteBishop",
-          "url": "https://assets-themes.chess.com/image/2ftt9/150/wb.png",
-          "sha256": "963fb4b5414ff4b1a4acfb917495e2725d2c504e96e8b26ac0063245b5181399"
-        },
-        {
-          "piece": "whiteRook",
-          "url": "https://assets-themes.chess.com/image/2ftt9/150/wr.png",
-          "sha256": "b2fc45e1f2303e7c932184ac2e6c300e7307593048044b853bd4b01a01f23ae9"
-        },
-        {
-          "piece": "whiteQueen",
-          "url": "https://assets-themes.chess.com/image/2ftt9/150/wq.png",
-          "sha256": "544d6d3de9ede17320b875abe32a23dd6d487f60857564938cd9ea25fc8426fc"
-        },
-        {
-          "piece": "whiteKing",
-          "url": "https://assets-themes.chess.com/image/2ftt9/150/wk.png",
-          "sha256": "323f46ad975c493214f60c4286c819e09a065cd4a50aa2ae58301ab329de39e3"
-        },
-        {
-          "piece": "blackPawn",
-          "url": "https://assets-themes.chess.com/image/2ftt9/150/bp.png",
-          "sha256": "cb8a0b430ae90573da337ec4206be2d291c77344b5cb5c88a75f87fea6cb077b"
-        },
-        {
-          "piece": "blackKnight",
-          "url": "https://assets-themes.chess.com/image/2ftt9/150/bn.png",
-          "sha256": "b4d607c9f4145ca0952af418d40ef79c629c9c58e6f44a0b9c65e9efadc2476d"
-        },
-        {
-          "piece": "blackBishop",
-          "url": "https://assets-themes.chess.com/image/2ftt9/150/bb.png",
-          "sha256": "01cb3647c320092dca4b9b37f436f90f75abdc82fea6296877d7fd4a82d2e595"
-        },
-        {
-          "piece": "blackRook",
-          "url": "https://assets-themes.chess.com/image/2ftt9/150/br.png",
-          "sha256": "b0b95ab905e6ce0e0e36b313099d5838ce9add76fb339c5a52ce712f069dccc9"
-        },
-        {
-          "piece": "blackQueen",
-          "url": "https://assets-themes.chess.com/image/2ftt9/150/bq.png",
-          "sha256": "eb09f833cf0971f71a52d7c8dcfb503880649a82a4f76ccb0d0405e35ce11d59"
-        },
-        {
-          "piece": "blackKing",
-          "url": "https://assets-themes.chess.com/image/2ftt9/150/bk.png",
-          "sha256": "66ec610c425599e7861c704f769b78823bcca7843e3baceab3c956e9e23fdf52"
+          "url": "https://assets-themes.chess.com/image/3zi4f/150/bk.png",
+          "sha256": "a64d65ed81160d413352214b5bc38cc3b66c8c81e8020d26f3ffbe703829ca01"
         }
       ]
     },
     {
       "id": "31cc022a-364f-11ef-8181-838295a4879f",
-      "name": "Bots - Roman Empire",
+      "name": "Romans",
       "included": true,
       "reason": null,
       "sources": [
@@ -4356,75 +3744,75 @@
     },
     {
       "id": "bca98efa-4eb7-11ef-8ea7-ff16f668466b",
-      "name": "Bots - Back to School",
+      "name": "Chalkboard",
       "included": true,
       "reason": null,
       "sources": [
         {
           "piece": "whitePawn",
-          "url": "https://assets-themes.chess.com/image/uf7ut/150/wp.png",
-          "sha256": "c427a5edd6e5686ab7e1139724ed666eb27dfb87d3cad013e4f80b0491894637"
+          "url": "https://assets-themes.chess.com/image/o2p3r/150/wp.png",
+          "sha256": "9b6dbd84ce040bd6fba024c652d8ee52a49dfe37fd360479cd224a58ba0013f6"
         },
         {
           "piece": "whiteKnight",
-          "url": "https://assets-themes.chess.com/image/uf7ut/150/wn.png",
-          "sha256": "6929563cf11e90b6f78d8d9014cb42d6ebc2004e2f8060df72e234fe21b317a3"
+          "url": "https://assets-themes.chess.com/image/o2p3r/150/wn.png",
+          "sha256": "4c2fddcbe4bf5b7410b9ad7209300da8678b8014b8f5feb9eedaa4cd965537cb"
         },
         {
           "piece": "whiteBishop",
-          "url": "https://assets-themes.chess.com/image/uf7ut/150/wb.png",
-          "sha256": "97d6ea8d62647aee5b06bb95d13ac7a169cf0c8c8993876cdcac930d99fc9b2d"
+          "url": "https://assets-themes.chess.com/image/o2p3r/150/wb.png",
+          "sha256": "99e0343d06f05a2a5b92a48afa625037fb7b8f6ef8a1b5f56be22fc10bac119e"
         },
         {
           "piece": "whiteRook",
-          "url": "https://assets-themes.chess.com/image/uf7ut/150/wr.png",
-          "sha256": "ce1dc48896cf3edcefbf437d67e6aac7a9c1ac04a7a3b943a3d0771a042d72f6"
+          "url": "https://assets-themes.chess.com/image/o2p3r/150/wr.png",
+          "sha256": "7085b358337bcc27bc02fd25055b56509fdbb677e9a9c7959c5968269adfde86"
         },
         {
           "piece": "whiteQueen",
-          "url": "https://assets-themes.chess.com/image/uf7ut/150/wq.png",
-          "sha256": "dbbf3b5f7ab1c980594445c4d737a224be5dd08d828861444ed75fb95be2c62a"
+          "url": "https://assets-themes.chess.com/image/o2p3r/150/wq.png",
+          "sha256": "05b9b4c49d5647a9d0c74cc9cfe4811cdad0e5fc0ca9ed954e0890b9ecc5a6a1"
         },
         {
           "piece": "whiteKing",
-          "url": "https://assets-themes.chess.com/image/uf7ut/150/wk.png",
-          "sha256": "9e54458cdb973fdd04a3bffca2681398f8e3553879f7dff1197189ba8f4ac124"
+          "url": "https://assets-themes.chess.com/image/o2p3r/150/wk.png",
+          "sha256": "42f2c6fd8b07b974a8ff9a27db42414d3bf04f1e4b3c0581d3da610109bfc8b7"
         },
         {
           "piece": "blackPawn",
-          "url": "https://assets-themes.chess.com/image/uf7ut/150/bp.png",
-          "sha256": "f4b4251d530c54a518d69bf41ef32b2c4f4f32d5a91cd6ac0fb89ccc25375d15"
+          "url": "https://assets-themes.chess.com/image/o2p3r/150/bp.png",
+          "sha256": "a3db30f4603ff2173e153bad8d72a8745a4c51d3e1aaf1ae8897d33854f2b408"
         },
         {
           "piece": "blackKnight",
-          "url": "https://assets-themes.chess.com/image/uf7ut/150/bn.png",
-          "sha256": "a702a990b953b865941b19bfa5f5e9414527d8c19c6e128d8646827f4a08898c"
+          "url": "https://assets-themes.chess.com/image/o2p3r/150/bn.png",
+          "sha256": "06f5fb85d1124246a57d27228caea0c4604919e62d94afd9b9ecd30863181e8f"
         },
         {
           "piece": "blackBishop",
-          "url": "https://assets-themes.chess.com/image/uf7ut/150/bb.png",
-          "sha256": "65bcb6a73db2cc2a43377aad3c7ed4573093aadbd09fb54dccb6ec39eb5edcf9"
+          "url": "https://assets-themes.chess.com/image/o2p3r/150/bb.png",
+          "sha256": "210ccd10a20c57467dd21c609916349cae61ad5affefae52bf55294f7a6765ef"
         },
         {
           "piece": "blackRook",
-          "url": "https://assets-themes.chess.com/image/uf7ut/150/br.png",
-          "sha256": "5ed9f0bbf56ffcb3ffa18cd4415b3f57d387daa7dbe9cccaf68217075f224b99"
+          "url": "https://assets-themes.chess.com/image/o2p3r/150/br.png",
+          "sha256": "1a421853483f1588fb11bc22b2835821eda296136df552a551d78c115ea19b0a"
         },
         {
           "piece": "blackQueen",
-          "url": "https://assets-themes.chess.com/image/uf7ut/150/bq.png",
-          "sha256": "2e05f67146f6434ea192318f63a693af32e9ffb3f9a8ed9a8090f04622f9c5fd"
+          "url": "https://assets-themes.chess.com/image/o2p3r/150/bq.png",
+          "sha256": "1d55333989df8877566b29d77de2473835d2d1600a9683a3db950241a54d798b"
         },
         {
           "piece": "blackKing",
-          "url": "https://assets-themes.chess.com/image/uf7ut/150/bk.png",
-          "sha256": "f617e04f236d6da1b3a27cdea4f0377cac061f7ca269d39bee371cd4d7d088da"
+          "url": "https://assets-themes.chess.com/image/o2p3r/150/bk.png",
+          "sha256": "52a4a20634b9e0850cd88c2406bfb05b22ddd86a1fd4c4d69200a1ccc0b89596"
         }
       ]
     },
     {
       "id": "074a3454-7f24-11ef-aaa3-59e2a3766215",
-      "name": "Bots - New Year\u0027s",
+      "name": "New Years",
       "included": true,
       "reason": null,
       "sources": [
@@ -4560,7 +3948,7 @@
     },
     {
       "id": "bee9d32c-a5d4-11ef-a8b9-d7b562bd86f5",
-      "name": "Sports - Basketball",
+      "name": "Basketball",
       "included": true,
       "reason": null,
       "sources": [
@@ -4628,7 +4016,7 @@
     },
     {
       "id": "7b00f6b4-ae6b-11ef-9d15-0186fa9ab4e7",
-      "name": "Bots - Holidays",
+      "name": "Peppermint",
       "included": true,
       "reason": null,
       "sources": [
@@ -4696,7 +4084,7 @@
     },
     {
       "id": "25925a56-dd87-11ef-bde4-597a21c94c88",
-      "name": "Bots - Dating/Bachelor",
+      "name": "Valentine",
       "included": true,
       "reason": null,
       "sources": [
@@ -4764,7 +4152,7 @@
     },
     {
       "id": "d3c9d542-f450-11ef-8bec-cf3cc27077a7",
-      "name": "Bots - Martin\u0027s Family",
+      "name": "Martin\u0027s Family",
       "included": true,
       "reason": null,
       "sources": [
@@ -4831,76 +4219,76 @@
       ]
     },
     {
-      "id": "d773b504-1d06-11ef-9072-77b473350f38",
-      "name": "Bots - Summer",
+      "id": "1f4f96b6-0c2d-11f0-8f78-a916695d501c",
+      "name": "Acacia",
       "included": true,
       "reason": null,
       "sources": [
         {
           "piece": "whitePawn",
-          "url": "https://assets-themes.chess.com/image/3zi4f/150/wp.png",
-          "sha256": "4a6a620684ef2fef719ad78b65014e300cf8937823220c4b61941e3129fd3d13"
+          "url": "https://assets-themes.chess.com/image/j9tjj/150/wp.png",
+          "sha256": "1c7e4d1127f74559f26ec3abd23634ac23f0141372b25d20e658927a80b95711"
         },
         {
           "piece": "whiteKnight",
-          "url": "https://assets-themes.chess.com/image/3zi4f/150/wn.png",
-          "sha256": "e519af80b77846a3389a3e43894bd9946746eaa9cdb15483dd137a0ccfa545e2"
+          "url": "https://assets-themes.chess.com/image/j9tjj/150/wn.png",
+          "sha256": "edac21e938634205fded4e8340d126387469c00bb58c77ddb6948e6fcba100ff"
         },
         {
           "piece": "whiteBishop",
-          "url": "https://assets-themes.chess.com/image/3zi4f/150/wb.png",
-          "sha256": "080cb236dc1f8cc414dedf75651c45faf7012763a9952e671035427e551f9dcc"
+          "url": "https://assets-themes.chess.com/image/j9tjj/150/wb.png",
+          "sha256": "f95b5252ce3b3593b0ae52d554decc68990102fa792a338c30525fef86aa4234"
         },
         {
           "piece": "whiteRook",
-          "url": "https://assets-themes.chess.com/image/3zi4f/150/wr.png",
-          "sha256": "c3014d55d044431c5905cf299232f9c8705c7942d09230d65b80f1c0709a8229"
+          "url": "https://assets-themes.chess.com/image/j9tjj/150/wr.png",
+          "sha256": "57d94a13298354d4ed98cbc4022abcb2ca5ce50a2007f44ff85361fe6a3d84e1"
         },
         {
           "piece": "whiteQueen",
-          "url": "https://assets-themes.chess.com/image/3zi4f/150/wq.png",
-          "sha256": "03af2a171b9c80e5cebe7cd8a3af9e7b58c0a34f30283506330b307f80f9215d"
+          "url": "https://assets-themes.chess.com/image/j9tjj/150/wq.png",
+          "sha256": "d39cb291d19e96b32839e98a4caff7168f644879a65cdf35239d3ef8dc9d971f"
         },
         {
           "piece": "whiteKing",
-          "url": "https://assets-themes.chess.com/image/3zi4f/150/wk.png",
-          "sha256": "5b08f3e82459ffb0310fca82a4e18a3f2fe9a1d1eeae7c8d9edaf58edff6c389"
+          "url": "https://assets-themes.chess.com/image/j9tjj/150/wk.png",
+          "sha256": "017bcc7a1883137b6b73b1d7538518228313df14dfe446e84efd663dddad5757"
         },
         {
           "piece": "blackPawn",
-          "url": "https://assets-themes.chess.com/image/3zi4f/150/bp.png",
-          "sha256": "18bef0e5fb21036b0446ec97cbee03c1d771c3160b84da88964e18d09eae8c31"
+          "url": "https://assets-themes.chess.com/image/j9tjj/150/bp.png",
+          "sha256": "c5962bfe2aba98fb618096088958c985f60c70f630ddbbc21e5bfe3cf126429d"
         },
         {
           "piece": "blackKnight",
-          "url": "https://assets-themes.chess.com/image/3zi4f/150/bn.png",
-          "sha256": "a2f73fe68192d5dca883c3a98efff5392ff87b473ff397c30dbac9b8c8650781"
+          "url": "https://assets-themes.chess.com/image/j9tjj/150/bn.png",
+          "sha256": "1cc01579c04ac3e4ccc819204b3b02a42c6a8c6fa566ffe973cdda75c7b4b140"
         },
         {
           "piece": "blackBishop",
-          "url": "https://assets-themes.chess.com/image/3zi4f/150/bb.png",
-          "sha256": "55e39a74c49471fd7b7bc946eccfc9e3a6625830b3714ff209568bf16817ad31"
+          "url": "https://assets-themes.chess.com/image/j9tjj/150/bb.png",
+          "sha256": "e079eb34fc075800dae559fe6130c9589f088cd1b3247bc154e6b4f30ffc4523"
         },
         {
           "piece": "blackRook",
-          "url": "https://assets-themes.chess.com/image/3zi4f/150/br.png",
-          "sha256": "8d40abf94ec5c29ab587d7039e9a09677bc6444c82a8675752764e30de2a0649"
+          "url": "https://assets-themes.chess.com/image/j9tjj/150/br.png",
+          "sha256": "2b814d6cfaad490cdcb8daae04059d6e4c8b42cad5938b60fbc0e48f472065f1"
         },
         {
           "piece": "blackQueen",
-          "url": "https://assets-themes.chess.com/image/3zi4f/150/bq.png",
-          "sha256": "9ee35d9e454c27d6ec5649e9655054c88b05d041c0a075711d9a9e076f193b00"
+          "url": "https://assets-themes.chess.com/image/j9tjj/150/bq.png",
+          "sha256": "c311b0b230a66c43a6547206a932c95301c05c65d1bf2aa810b1df930b9f9342"
         },
         {
           "piece": "blackKing",
-          "url": "https://assets-themes.chess.com/image/3zi4f/150/bk.png",
-          "sha256": "a64d65ed81160d413352214b5bc38cc3b66c8c81e8020d26f3ffbe703829ca01"
+          "url": "https://assets-themes.chess.com/image/j9tjj/150/bk.png",
+          "sha256": "f1a61712ba2cbd02f413429c7db99db41cc83eed927bc37cf6374c81a3042a56"
         }
       ]
     },
     {
       "id": "b636a5a4-261f-11f0-a8b0-59187409a7be",
-      "name": "Bots - Heist",
+      "name": "Heist",
       "included": true,
       "reason": null,
       "sources": [
@@ -5240,7 +4628,7 @@
     },
     {
       "id": "863f3a9e-3981-11f0-bcff-356d7397b880",
-      "name": "Bots - Enter The Dojo",
+      "name": "Dojo",
       "included": true,
       "reason": null,
       "sources": [
@@ -5308,7 +4696,7 @@
     },
     {
       "id": "2c1ca3a6-4c70-11f0-b6a7-61baa865abfd",
-      "name": "Event - Esports World Cup",
+      "name": "Esports",
       "included": true,
       "reason": null,
       "sources": [
@@ -5376,7 +4764,7 @@
     },
     {
       "id": "6cf0f370-4c96-11f0-9cde-efd5d48c1dbe",
-      "name": "Test - Simple",
+      "name": "Simple",
       "included": true,
       "reason": null,
       "sources": [
@@ -5439,6 +4827,2658 @@
           "piece": "blackKing",
           "url": "https://assets-themes.chess.com/image/w0nwc/150/bk.png",
           "sha256": "204f586e07965629df0587321a50e4eb1baf6cea5c25cf8715ee5852bfabb764"
+        }
+      ]
+    },
+    {
+      "id": "659749c0-543a-11f0-a54d-69391185bff6",
+      "name": "Dinos",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/nly9k/150/wp.png",
+          "sha256": "832fe8457fcad469eee06707b10e43b0790f6faeae71b7859754a94fa172a663"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/nly9k/150/wn.png",
+          "sha256": "770bc9d037a811e772afc0adb5c4ad115e660fec386599e165b5bf2b42579d51"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/nly9k/150/wb.png",
+          "sha256": "1ad745cf33ca74d6ec88b8c031c837ba8ec96cfd818827fb74662930aaf41607"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/nly9k/150/wr.png",
+          "sha256": "805aa7b45e5f6a2b24dce34076dfe50f9ebf0d6b8ae5890c8ca861fef2abe2ab"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/nly9k/150/wq.png",
+          "sha256": "b5b4085a33ae5541a5778624d592a08f7bba447bda2b9b9df37bd5bf5644158a"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/nly9k/150/wk.png",
+          "sha256": "fd5f6736805cb79d3014381c599e03f0fb1ac4e38aeecaeefefe3ead517b279e"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/nly9k/150/bp.png",
+          "sha256": "b70db9e5593c8a047228ef6f293ad28c1f151d38b3bb4144599589367302c17c"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/nly9k/150/bn.png",
+          "sha256": "418f93d57d2a9f109aa446e0cd08ee3ab48aa13e6c49efcf7d169fc67ef5662e"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/nly9k/150/bb.png",
+          "sha256": "f72b1700c7c38e624ee7da4c37467a67eb2fdfc4614c9eee5dc261441810331d"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/nly9k/150/br.png",
+          "sha256": "53a711834e5512c324aa0ebd093c6dbd7a87b922c07656fb5b830dff6927aaf6"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/nly9k/150/bq.png",
+          "sha256": "dea727334e31198c3a2f2fce58a4d8f35544e9c5ab58c1eb42f0caa4283b6262"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/nly9k/150/bk.png",
+          "sha256": "b1517d89e5f131be10ee32de1d55c03caa902e946d3a2a6456dfd64e6ffa5762"
+        }
+      ]
+    },
+    {
+      "id": "88e9607c-6c66-11f0-991d-7f860688752f",
+      "name": "BBQ",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/qz4f8/150/wp.png",
+          "sha256": "019be033c71ec4bc263355e9110076f339c3e75e7be8232603ad1826479a383c"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/qz4f8/150/wn.png",
+          "sha256": "ae19af784f572fbe35e9276cf70beb933c891b375a7d9a28c3906d896e92cec0"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/qz4f8/150/wb.png",
+          "sha256": "2f144c156b47753ce7a391ee28c83fc4f2bfdcf5f22b395a468dd1a0457978ed"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/qz4f8/150/wr.png",
+          "sha256": "99f14ced67e268e34c2519815bf6f7ccc3d2b4f7f8d9ca57c08dc18d76f960fe"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/qz4f8/150/wq.png",
+          "sha256": "095f118202a61b4b5d3f79277236969e7c6ad5fdf600f32e3c76b2da4dfc2779"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/qz4f8/150/wk.png",
+          "sha256": "83ecfa350a2d1f372d0e7c048cf0155314cc69adab2c91920ca82be5d14c2224"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/qz4f8/150/bp.png",
+          "sha256": "5e4eb1e9aeb979a1fe16b602ba4ffe45cf6fe549c169e61f0fa1a5a0a4620ff5"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/qz4f8/150/bn.png",
+          "sha256": "2a92421e2553d8792a6143e22f0dd1361460b702121cb9f2479cf30686a3bf12"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/qz4f8/150/bb.png",
+          "sha256": "745fd95268ba31c7c76ac79b476b3bafa3fcb24d5dc674fab8269d1e3481705e"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/qz4f8/150/br.png",
+          "sha256": "c75dedb4297c0d32fa522302d7aabf5e259ca4dc3771702b2c23b366908ee67a"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/qz4f8/150/bq.png",
+          "sha256": "26f9f18f40051983283d72d2a86101a6e693b2e04c340f07a9977dd26a343020"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/qz4f8/150/bk.png",
+          "sha256": "424b4cf72f854a9c4a6a94b7054e3568a7643a26a7c247bab76d396921dd01a2"
+        }
+      ]
+    },
+    {
+      "id": "02c11cca-7de5-11f0-b1bb-fd03c129828f",
+      "name": "Neo 2.5D",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/qmhri/150/wp.png",
+          "sha256": "a5e9a35796cc6cdc148aed949896b4077829b2aed5b6c31019ed06268d7837cf"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/qmhri/150/wn.png",
+          "sha256": "8248f97b6cbcab7c5951ddbe015bfdff034338ca207cfd29e881f57c1a9e0737"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/qmhri/150/wb.png",
+          "sha256": "0cb5e87fdec726845d8a4f5b9eb869d3e8f075f62ddc39442bb1464e5b09b51a"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/qmhri/150/wr.png",
+          "sha256": "69640c79f066b57036d1fd43ef221fff5037552e7b8837d75213f759568208de"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/qmhri/150/wq.png",
+          "sha256": "d5ef393393168790bc4b6981b6e04fdf9ecef38b70318b009cf3cb8587b54b29"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/qmhri/150/wk.png",
+          "sha256": "f1d733f7204df70d092da3f1cc6fd2dddea5b39ce07fba39984bca9aa238d6fb"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/qmhri/150/bp.png",
+          "sha256": "62b95923d7fd86406109e8f0d76e7f48d71351927b54c9b47a013c5c9e47c71d"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/qmhri/150/bn.png",
+          "sha256": "af8e771d9791fa72874ccd7187b0bcf1e2f02c49aed2dffc6321128df6942f26"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/qmhri/150/bb.png",
+          "sha256": "8546ea40f83211fcc0da769fc4b85bcb36724aa9b4a7f9c335dd43a4c956edcf"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/qmhri/150/br.png",
+          "sha256": "6d928747ffbbb92270cb012d4cb88221013f1f93c43af736641280eb9e86d325"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/qmhri/150/bq.png",
+          "sha256": "9b1592147afd0283f883da66f3bd0b05e00542b630dae4fb1aaefcac19bee009"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/qmhri/150/bk.png",
+          "sha256": "729c94354b6ca07346d964017b9c18dc29597194b1e4ed561605060ebed02b3e"
+        }
+      ]
+    },
+    {
+      "id": "fd3f4118-8411-11f0-9b11-37aedcfa9a9a",
+      "name": "16 Bit",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/ig84d/150/wp.png",
+          "sha256": "62dbf99db38564405b74b1e7a4f780338538e7ab717b5fa3401a7b98f6da5b4a"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/ig84d/150/wn.png",
+          "sha256": "e0ff02b8c36eb11738bbf7f3d386448c040937eab5f47dff355bccba20c2180f"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/ig84d/150/wb.png",
+          "sha256": "3fc580aa0916d00e00e1004a0b2650f21f751733a990208a6e0eb445c280d2d6"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/ig84d/150/wr.png",
+          "sha256": "a55ed8b25f04079e2f4e405416a8ff3064ad7d4d4366d38bb43c3f488951b091"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/ig84d/150/wq.png",
+          "sha256": "8344cebc422285fc0cef99102eda7e3f806c5321b3e460fe30bdc31490ee2ad8"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/ig84d/150/wk.png",
+          "sha256": "7c510c1f5c631203d39d1f546f67cfdb4d6375de7253f3ca7a4234ea3f85c9c8"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/ig84d/150/bp.png",
+          "sha256": "106ce6ee08bc09a4bc7dfdb24617c4003a00372ef231e7fe302c62d5ee37085c"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/ig84d/150/bn.png",
+          "sha256": "ed3c164446fcdf0bd0693fce033cc6033d7108a140fa96ca9974f8912ea58aaf"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/ig84d/150/bb.png",
+          "sha256": "b0f2c18000839c459c6dd0026d13a06eef5edb45d956950a8245bb0d5da71b2d"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/ig84d/150/br.png",
+          "sha256": "0a026a42f5133b3243e9db967e796922f837d09c265a6ad984951ff455306cea"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/ig84d/150/bq.png",
+          "sha256": "0a3ece00c7c4c652aea1010b8a5bc8212ac7e5085803a55454af037bdde9330f"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/ig84d/150/bk.png",
+          "sha256": "18f38208ad15139eb928aa11b7cc9ca811702554c83b38440efbe32354ee60f0"
+        }
+      ]
+    },
+    {
+      "id": "18a315e6-97f5-11f0-a292-69b082148c3b",
+      "name": "Haunted",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/c527p/150/wp.png",
+          "sha256": "133ec3a06b82ea2fd3691ab637c0b2401a247b7e65be200f6845a864e5d7b7fc"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/c527p/150/wn.png",
+          "sha256": "aed036fdf23a44dff70282c59fbd993d8703b8f2448aa13511f7294b1bccbedb"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/c527p/150/wb.png",
+          "sha256": "bf3e8e6925a1c394859fd5fa0fcb2b508efb184a02cdc2fd535068b41b95e0c7"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/c527p/150/wr.png",
+          "sha256": "59bd15869177a056fd502ad98cea102337f8db8beed6306dccb054932d3c855d"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/c527p/150/wq.png",
+          "sha256": "6d2cb8a5128df703706a89f06935a86b2c4bef424c81f78d45fb2d27ac61d55d"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/c527p/150/wk.png",
+          "sha256": "2437cb77a3ce0f55b0757610c5590ca6725dbc7e5d0142cdc0bebab9a25b0835"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/c527p/150/bp.png",
+          "sha256": "d04edb5955004ded335228bd78a159b57776c508c632e8dc0070f1845489d12c"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/c527p/150/bn.png",
+          "sha256": "4da2ef2bff82a29ddf68ec100e9c12b8ff856db0323bab9907e63d7d961e4376"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/c527p/150/bb.png",
+          "sha256": "1b2f8cd9c557ac4d6173c627f08358b238623de40e6dd3aaf35d8897095d14eb"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/c527p/150/br.png",
+          "sha256": "54277ee51a678dbfb5f61958ddb445b1d13350e07bd100996c2091f94adfc688"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/c527p/150/bq.png",
+          "sha256": "d3c1b55f2b207c7ca2b99b6985538367c952108fcb54d3f20693f26a4e637412"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/c527p/150/bk.png",
+          "sha256": "b9422bb470d5d9e99a2998349e72d7b8074aab29de603f5fe9763c9afa203a30"
+        }
+      ]
+    },
+    {
+      "id": "cfee9d4e-a900-11f0-8cf1-7b03de025275",
+      "name": "RuneScape",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/oplnf/150/wp.png",
+          "sha256": "08448e3c440993654fc202429c90b4ba29273c902c00d6620ed1c27a3bc560b1"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/oplnf/150/wn.png",
+          "sha256": "65d3fa2e6927ee7b57ac69f2242932f50026eba478bd5c1f4975fdc4a9c28919"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/oplnf/150/wb.png",
+          "sha256": "c75c1efabec943d5bf6734fd88ec3a13ab9393bbf5ae7f75664eb08c7eb65532"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/oplnf/150/wr.png",
+          "sha256": "38ef6886ae75931c77ad55837a5712375647300ad3b4ccc0dab27142cba81c35"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/oplnf/150/wq.png",
+          "sha256": "01ce517eae7c540e69aa03fa8f80f0999ed8b8de2e361b57eb22621f47b5663a"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/oplnf/150/wk.png",
+          "sha256": "a55799ec72121cfbfd4a1b6be16b1d0514cd440860c5dd0dc8c4b93907f09b89"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/oplnf/150/bp.png",
+          "sha256": "1edb77303fe6149d5fd32e7cec53b1a847d5ad0c71ecaa416fb8f061b2269461"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/oplnf/150/bn.png",
+          "sha256": "c112e4befbf5d4e41f5e547e7bbfd583a66c8f8277b9893732d8c8edc0a21a0b"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/oplnf/150/bb.png",
+          "sha256": "93fcd7ba246e842d2031ceb7436d03f5770db833a2d9599f24579c0440e5f333"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/oplnf/150/br.png",
+          "sha256": "b6ad6d1658b8fce72d5cd25c55f9da5ee5e4a5c46b3d072164a69ebafc5fcfd1"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/oplnf/150/bq.png",
+          "sha256": "f9fa296a9764d900727420946a43458e0ba8e413390f364c0b80efcfffd6dc31"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/oplnf/150/bk.png",
+          "sha256": "7c3e4f48244ce857785db3dc4ab7465a3ca85ee1c64b007aca43fb711f7bc581"
+        }
+      ]
+    },
+    {
+      "id": "bd1dd974-cc72-11f0-9610-5b918066a5d2",
+      "name": "Glacier",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/uc4sd/150/wp.png",
+          "sha256": "3de4b4aa2a66784a531c00daa201a19acfbb405dca976833d0595a59a0bebda7"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/uc4sd/150/wn.png",
+          "sha256": "4a335a67d8123ca7ebdf624edf73bc55be7f6719b59e46aef396063a9b8d0b6b"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/uc4sd/150/wb.png",
+          "sha256": "6525ea977a9ece34b2424768aac1b186f8532efe6cd05d0bdc2e402d62bf09ba"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/uc4sd/150/wr.png",
+          "sha256": "55f97707b1ccdb280a68147e9532d322b1f3cb50395014c065206a9560351d34"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/uc4sd/150/wq.png",
+          "sha256": "95be548fa652f284af0403e5ad0154942e3a6c9ff564d53275496d92e27905dc"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/uc4sd/150/wk.png",
+          "sha256": "815c7f85cc3fe8c560d5f750df3aa736384fc598ed799b39d366a16ffa9d86b1"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/uc4sd/150/bp.png",
+          "sha256": "e28b75e0d0facc96fedd158e15731216482923f9d54f92c464e278929efa3700"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/uc4sd/150/bn.png",
+          "sha256": "d729780ebcff9566e9dfea2f372ed540969f58565c39cf28f91a4fc499e1003f"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/uc4sd/150/bb.png",
+          "sha256": "b2cc206be6dc1278a3bf301e4a2ac49612ed5e5267689536dd9521a2f9d116c3"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/uc4sd/150/br.png",
+          "sha256": "55be6bc6e50fcdaa83fb35b1c170d14a8b41deb30dc6c5d8a77c76ee5f020dae"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/uc4sd/150/bq.png",
+          "sha256": "31ef59658a782f503fe54764c8815cda32d0f68f9feba25a30fb46169e75db11"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/uc4sd/150/bk.png",
+          "sha256": "436f6197614daf4a95105132e03760fdbfaa4ff184ef1dcd2f0452a4ee250b14"
+        }
+      ]
+    },
+    {
+      "id": "d88d3858-fb93-11f0-9806-c3eeb83d7226",
+      "name": "Winter Games",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/rdm8q/150/wp.png",
+          "sha256": "9a288d610b27c154bb73134b9e6809b8ea31aac2e603b0fd7711fc587a7c574a"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/rdm8q/150/wn.png",
+          "sha256": "75f522e676f830f13adfac62372877c2187d8d2ec2131e46a768b6d65f6fcb73"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/rdm8q/150/wb.png",
+          "sha256": "029f201a64c5b7720cdc12225543e4164fbeeb5b3aad2143d7e8aad53d55c644"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/rdm8q/150/wr.png",
+          "sha256": "6c2f0a9e648907eb18635d3adf1e03210107a31f48f45f6e440690436e699839"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/rdm8q/150/wq.png",
+          "sha256": "fe882235723c96a11a0871aea41c8ffc14e4151cd17721fd5b424c517fafad89"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/rdm8q/150/wk.png",
+          "sha256": "95d6958d7dc8244b88f0c096917e02c31da1e1dfee6cc9340cd14c841f033413"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/rdm8q/150/bp.png",
+          "sha256": "b551395e87e5a4ec1bef707784a248a8c50f9a112e3af6ba7ce07b0a8dd144a5"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/rdm8q/150/bn.png",
+          "sha256": "f9c443998776ffa8c706123e7f6db768a2bebc7c8ea72e94bb4aee303b906dff"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/rdm8q/150/bb.png",
+          "sha256": "5204b288420b15f8e958ff90b7b352613c90a8658be8f188b0c547d91e765522"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/rdm8q/150/br.png",
+          "sha256": "3f1e578077ef9ee0c70d15cae799960bb5600e3e1f7145c32a3d1ee0e88bd341"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/rdm8q/150/bq.png",
+          "sha256": "86aa1384e6da5149b9f762638a8fafaf9a4c274e7291dfdf3058520642045b7f"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/rdm8q/150/bk.png",
+          "sha256": "9b34267953e2d2f6c8a4094bfd259a864d6174031257259f3cd6422efc8ab755"
+        }
+      ]
+    },
+    {
+      "id": "3d2b9fac-01c5-11f1-857a-7d820343e731",
+      "name": "War is Over",
+      "included": false,
+      "reason": "Duplicate piece artwork",
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/4b7r9/150/wp.png",
+          "sha256": "0237c75308e3e06fab4661652a0ad3f9cacce057fa8e2d4a4593fc374e2c4e69"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/4b7r9/150/wn.png",
+          "sha256": "fd7cfcb3b89d7a769c8f349ba204f5b06e9e349df3ede30bad79746b66822f3c"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/4b7r9/150/wb.png",
+          "sha256": "9881cb702bf202b008c8de39d3e5e31954d38f7d0c08dc2c61078d69a93036b3"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/4b7r9/150/wr.png",
+          "sha256": "909725e58b727a94a5940419db20b1c5aa1f612681ec73f50a7f4cd523681b7f"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/4b7r9/150/wq.png",
+          "sha256": "b58b5bfef9c301b6ec85d60b31915581adaaf196ae0b4ba208045e00224ab45a"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/4b7r9/150/wk.png",
+          "sha256": "adfeacb8344ddf2c5fb745c42b4fc33ad9b907a84f77ebc8de5a96d6dd4a5d9f"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/4b7r9/150/bp.png",
+          "sha256": "0237c75308e3e06fab4661652a0ad3f9cacce057fa8e2d4a4593fc374e2c4e69"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/4b7r9/150/bn.png",
+          "sha256": "fd7cfcb3b89d7a769c8f349ba204f5b06e9e349df3ede30bad79746b66822f3c"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/4b7r9/150/bb.png",
+          "sha256": "9881cb702bf202b008c8de39d3e5e31954d38f7d0c08dc2c61078d69a93036b3"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/4b7r9/150/br.png",
+          "sha256": "909725e58b727a94a5940419db20b1c5aa1f612681ec73f50a7f4cd523681b7f"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/4b7r9/150/bq.png",
+          "sha256": "b58b5bfef9c301b6ec85d60b31915581adaaf196ae0b4ba208045e00224ab45a"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/4b7r9/150/bk.png",
+          "sha256": "adfeacb8344ddf2c5fb745c42b4fc33ad9b907a84f77ebc8de5a96d6dd4a5d9f"
+        }
+      ]
+    },
+    {
+      "id": "40a287ce-1564-11f1-9b28-b18f564cf26e",
+      "name": "KPop",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/41sk1/150/wp.png",
+          "sha256": "4ef04171bd8c84267f354e4e6b5ee3a6641a6f10c3034d109a49ee338582adf3"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/41sk1/150/wn.png",
+          "sha256": "42abc6568dc7f5c8bc30d9a50b3e9f78a55feacc7169b3b78a2121656aa46488"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/41sk1/150/wb.png",
+          "sha256": "d12d4c936636c78299b96ad40a2123ce56ef07ba90de4a6121de22969caec9c7"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/41sk1/150/wr.png",
+          "sha256": "8d4ad545451b53609fc4a8040b86edce7411adfe7c2284dda14ab02f92a6eab7"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/41sk1/150/wq.png",
+          "sha256": "bb0551fe6e764732eecfebe849287958de389094c483b977f669ac3f34757aa6"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/41sk1/150/wk.png",
+          "sha256": "23e20d50eabdcb7b35a318a976c6bd82279a77d78d98003805144a8170bfbffa"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/41sk1/150/bp.png",
+          "sha256": "bea141de4eb02628117803228ead8b8a4a2404ba8dc36c80af872b44a10f5d9d"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/41sk1/150/bn.png",
+          "sha256": "e661b8f122c9c5650be6b9c76f6e5182ce942cc38dff0d3dda51fd5867fef86f"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/41sk1/150/bb.png",
+          "sha256": "1d9734bc2950a0c67a8026f59a3991025f116b435004783b63ddc88c254682c2"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/41sk1/150/br.png",
+          "sha256": "cd6b857b99f8c15b58ebb78abe40b6bd8b981722723d95c846993b2119f4b05e"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/41sk1/150/bq.png",
+          "sha256": "b0280d2861c631df1e11013af0260b4724d5278669265ae3c4564ced607d3087"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/41sk1/150/bk.png",
+          "sha256": "502538387236152015fb578504174149ed373ccf8ec15dfad186455053bbaeb0"
+        }
+      ]
+    },
+    {
+      "id": "100e06ec-22c0-11f1-a31d-8f851b449445",
+      "name": "Circus",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/jeqhq/150/wp.png",
+          "sha256": "cd5e68037fc3810809d4c38faf39480f50996ba41b92e4918fa1c16c245d31f3"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/jeqhq/150/wn.png",
+          "sha256": "8ae5e35cc472b17dc3180a52b35a21f00af092eef39b4905767dce89aab9b4b6"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/jeqhq/150/wb.png",
+          "sha256": "ac18d5af0bdba016fa1924acdd3946f671513549837d37486753c88b336075f3"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/jeqhq/150/wr.png",
+          "sha256": "30656a7dbe7ff744c233ad7bc3419a99739fa1b36be3971bafab0400463ef19f"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/jeqhq/150/wq.png",
+          "sha256": "47d372f01620e9f3ce0e83088279fcab57bc78d6dd9416fe0a9079c83617cddf"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/jeqhq/150/wk.png",
+          "sha256": "afde30f82fc9381a9763dbc689dc06d6f8488c37ed2f8ffad64bd240f22061df"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/jeqhq/150/bp.png",
+          "sha256": "ccd0eeb9de9a6c0b5b8391c67f601def3971b9c75e5631ea480c5c9900d1fc43"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/jeqhq/150/bn.png",
+          "sha256": "6393afc37e7dff81acdb806c445822e98d5429673b752a0f50a29899f3d38c9d"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/jeqhq/150/bb.png",
+          "sha256": "a91d00e7d3585f75fa6b1d2cd77e4f3d9ab1ee811ea852fac33c784a89c58598"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/jeqhq/150/br.png",
+          "sha256": "a674371c90e4d2f80cc83abae90d2ea1866eb656f7875afcdba2ef97e8865380"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/jeqhq/150/bq.png",
+          "sha256": "9fb544b0e1f5a275f78560e0e36baedb93aa467f54c1c3f8c74887b3a009d9fb"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/jeqhq/150/bk.png",
+          "sha256": "d158b114beea7396435a0495d4697217213b4c1db1ae411b2518a98776c10fb3"
+        }
+      ]
+    },
+    {
+      "id": "410bfb84-ed02-11f1-aa60-07d04d379946",
+      "name": "Burgundy",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/4zzqd/150/wp.png",
+          "sha256": "eae73b2d83791bee3292c403bf3d43d7eeab2ce8f5e8eb31a0b5513ae1bbf225"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/4zzqd/150/wn.png",
+          "sha256": "c277a04da9e0b58f71ae55a063e8f96c1d2110658aaf7ccc509f14e811fa5b1e"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/4zzqd/150/wb.png",
+          "sha256": "7f48debc099f5b0d2bafad9b68f3965d427a019a52f7a481c99826fc49feebf7"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/4zzqd/150/wr.png",
+          "sha256": "07a364b87e4f81bea330594aa636db0e88850e9c66adf2c6931f4cf3d79c82fd"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/4zzqd/150/wq.png",
+          "sha256": "e0d157c3b0105865c4aba90c3dfe42103f23a19a2fc5bc93dd543e56ca76bef5"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/4zzqd/150/wk.png",
+          "sha256": "d7140884d46bb5fefcee57c8ddd58e1f83587e86a233c923c39165e014659c78"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/4zzqd/150/bp.png",
+          "sha256": "ce807bb59e6ecf69f46a5c9a64c1620ce3a6f972488e164aafdc267ead83bf89"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/4zzqd/150/bn.png",
+          "sha256": "c29143bffd336267ab57f54a249940efbc8bd68f9748fe6b9a526d24a82f1a40"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/4zzqd/150/bb.png",
+          "sha256": "d2759bf8631fbed49167cf7b8b0c80aea6c5441f61a16d5fd2cab63d7ad67f2b"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/4zzqd/150/br.png",
+          "sha256": "9650c90640dc5531d5db8761a2c369c672a0f7cb461cef36dca89db7c3bccad1"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/4zzqd/150/bq.png",
+          "sha256": "3921c75bfae1dbf16cd96572508da7ea036a632555d4232d4e911cbad02dfb14"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/4zzqd/150/bk.png",
+          "sha256": "2b402a23f46716155eb4e90587259324ef1cdf9397b803119b7f63ada02e8cb2"
+        }
+      ]
+    },
+    {
+      "id": "f5a765be-ed03-11f1-bec1-cd885af081a1",
+      "name": "Amethyst",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/xbtl4/150/wp.png",
+          "sha256": "2a3980d5810abdbfacdb64c5dd806cdbd82c73c441d14aea731121d662e58e6c"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/xbtl4/150/wn.png",
+          "sha256": "03787d7a629d4418f2c1b5ea7feb06bff07841a7939af2617360d44cef373aaa"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/xbtl4/150/wb.png",
+          "sha256": "38614a14bbfbd117cf42d03e3fdab78c8ddac722a2ed83fccd04d74a277674c7"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/xbtl4/150/wr.png",
+          "sha256": "0384d1e2423e421a47367ae1a82272f462b63513fa6b0c82ed2f633e8aab31a9"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/xbtl4/150/wq.png",
+          "sha256": "562c82c0d585da84982950ebea703ce4ed8465162b648e00abf096b626d09a83"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/xbtl4/150/wk.png",
+          "sha256": "0b8a58566f287a6b2f21a4bb3c7e11660e35eb4bb26f3eb5e53004a8f93ec04d"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/xbtl4/150/bp.png",
+          "sha256": "2f04997f2e02efbd9a09cca9f233a0c23428694417eab7f8669608bd94e8f2b8"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/xbtl4/150/bn.png",
+          "sha256": "e58950ecc4fc5e0938223c4c34041aa934aa6a6378c39b970c64c82cffa9064a"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/xbtl4/150/bb.png",
+          "sha256": "d4861e8426e0d5f8e94c2ca08849f7a7ad435f19d3dde5e8618a35a964bf4cdb"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/xbtl4/150/br.png",
+          "sha256": "cc5794067145f1801764f830a2f154b67c1b18e247ff8bf60317020ec9766bd8"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/xbtl4/150/bq.png",
+          "sha256": "eee993c3b7c3ba4e3960a012c9b60d64fa6d75875a589191bceba3827a6770a3"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/xbtl4/150/bk.png",
+          "sha256": "8079f2cd31f2e7ff272bfe1cb423478f1c62a40fea26b83e0f547640f92b8032"
+        }
+      ]
+    },
+    {
+      "id": "026ac700-ed04-11f1-8b30-f54b7d7c0086",
+      "name": "Balance",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/lvcf7/150/wp.png",
+          "sha256": "cd049a1ff5900eb27acdb2defdf042d5d34ae24d12a308a84e2f08c9eaed1bb6"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/lvcf7/150/wn.png",
+          "sha256": "5f10eb4097adf1fe510a19ba5845ff10f7e9566c5c4f50f63a49401a905092d9"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/lvcf7/150/wb.png",
+          "sha256": "90fbb813a60129d4f52c92b2ccee75656728590126c50226e13683a4aa67d8f6"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/lvcf7/150/wr.png",
+          "sha256": "cbf5aeb713a6e4107a4b2cddc11217497f5170799599b213d9ecc44c85bfe320"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/lvcf7/150/wq.png",
+          "sha256": "c8b6528f581493ded108b5519597abdab093196fd74af9a6792d8aa3784533b3"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/lvcf7/150/wk.png",
+          "sha256": "37331c153a6f5d5f2dc527fbda6008dc97fc158326ac7a202bc77c1c28efd842"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/lvcf7/150/bp.png",
+          "sha256": "9cc91dbb1a6056398819b1cfaef955bb353c807d7c0496fcf3d1f048261bf0d4"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/lvcf7/150/bn.png",
+          "sha256": "a1eeb64090a4240606c6d5887a10c761e14ee2ac8d7dcc5bfe4b8268514570e4"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/lvcf7/150/bb.png",
+          "sha256": "dde28d504b164a8044849b12dae0ecdf8b8819a07304cc59cd2fe216a36e72c9"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/lvcf7/150/br.png",
+          "sha256": "cc52f8df7ad8fc8fde7ed7c7413225805394b7d31f3aa0bdb2b7d333143cbf49"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/lvcf7/150/bq.png",
+          "sha256": "751d16ee0f9cb963c2c3d89acddde82023a923e4fb7c7462675fab1815429783"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/lvcf7/150/bk.png",
+          "sha256": "a813b9e00ccef78b0c26e3757fb94249468e4ccb783e45742b9d1d61bf92969c"
+        }
+      ]
+    },
+    {
+      "id": "250a3246-ed04-11f1-8584-9934549855bc",
+      "name": "Banner",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/eyd18/150/wp.png",
+          "sha256": "a6fc085698f708a29234441a1069945c983a5ccf18cc03a4c1005487b6b16ef7"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/eyd18/150/wn.png",
+          "sha256": "56dc1e908b4fc3485a528a2aef557056c71b3d0a0d4d2e142aa881223951f77f"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/eyd18/150/wb.png",
+          "sha256": "f2857d670b3ecb47c6c35446f0f7624720c56f033d8359575975a6b83b97a823"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/eyd18/150/wr.png",
+          "sha256": "dcc349729d6f9accf3e8b4135f15ee08b4ee67048b04fd50c4a705b4783e753d"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/eyd18/150/wq.png",
+          "sha256": "e514264d90d436e91dfd8e829ffe7ae04c755c4c736c15bd5cc8c628adae944d"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/eyd18/150/wk.png",
+          "sha256": "df5a6007c558bf678c89b3dce36671ded568ea37ed955ca26bed5ff979546ece"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/eyd18/150/bp.png",
+          "sha256": "835403790cdc836f0c6a20963a14ca6f4446ebd2963af1ff757f0d4ac4770b28"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/eyd18/150/bn.png",
+          "sha256": "97f9ae3877b0b80680243baefb4fe2491918705ecc5ce0e984dc1bff326908ee"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/eyd18/150/bb.png",
+          "sha256": "948a98cf9157adb1f3fd424e352b978891809015d6f85f07c329f5146e2e2c84"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/eyd18/150/br.png",
+          "sha256": "65835f1aff2279ee25a5b30314142a1660384fecc85a2f5abf60508107d09bf0"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/eyd18/150/bq.png",
+          "sha256": "fb91777ffb273fd7c86e679c106e43a3e85a6d4356aed75c5bc59b2961259b6a"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/eyd18/150/bk.png",
+          "sha256": "243a1a8bd4cc3236d8169d13a6b995de9ecc382ade90ea83df61624c74576c70"
+        }
+      ]
+    },
+    {
+      "id": "313835ea-ed04-11f1-8c14-57c0f2934b8d",
+      "name": "Copper",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/7bwa6/150/wp.png",
+          "sha256": "f0781c93e91388d36e07dc90464d9b68eb238a2a2e84fd27ba8e83a4495a8877"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/7bwa6/150/wn.png",
+          "sha256": "dcd9a8cd097b7758f334036aa067229f4d36ef58d15854e8e241a8abf5212fc4"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/7bwa6/150/wb.png",
+          "sha256": "d881f523383bb376e0022f103fa3cfba3faebaff7941f7edd312f3e5c931ba5c"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/7bwa6/150/wr.png",
+          "sha256": "7d193808201f10460cf19b474613129ce685e6b2cced09a22d47742fb3d1122d"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/7bwa6/150/wq.png",
+          "sha256": "195fa57f05a6f1b47048a053e2830274f315daf4980bd02bf19a3775b7918f3b"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/7bwa6/150/wk.png",
+          "sha256": "8b5643c19f9cefe1e6781861e40a5a4cb7913edde9d3edc0791d7c9d52615406"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/7bwa6/150/bp.png",
+          "sha256": "04ad80f638efae5402d0ee465e040a76c4c790ff94b9d683619ce284764d4c81"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/7bwa6/150/bn.png",
+          "sha256": "ee7097a912f51a5a9de659d3c4e81137f6d44897a95e3e62f69b24b8a3320c9a"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/7bwa6/150/bb.png",
+          "sha256": "f497a025fc28775b369aa151588fc3102624a74d510c1cdc46b49f1ebc8477be"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/7bwa6/150/br.png",
+          "sha256": "4c224fbe55fefd73d030517f0315926b6d94d499f5c100dfe727b866b0e2c642"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/7bwa6/150/bq.png",
+          "sha256": "825a7bbd128b63f23585773ba2a772885996007680cc1ecce21c1c2e92872a8c"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/7bwa6/150/bk.png",
+          "sha256": "444d5810d98d5639f3d5f3baa97f3f92e068f4e8954e54a030399dff4b670c06"
+        }
+      ]
+    },
+    {
+      "id": "3ed55b9c-ed04-11f1-b8f3-55705c4ecf59",
+      "name": "Champion",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/tus0v/150/wp.png",
+          "sha256": "6a5f1ec31c65de00d7ad8edc56bea59575653adadfebed39278f734a84aa8c11"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/tus0v/150/wn.png",
+          "sha256": "9b137bfa29245df09aed4ffbdebd3bb36509b2acce6741b75d5cbbab0dc522ec"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/tus0v/150/wb.png",
+          "sha256": "78bc45468d3146b0e159826414cbb0bb87a04a2f5420640872e90d82e01a48d6"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/tus0v/150/wr.png",
+          "sha256": "41e1e5143b78b16f9304a5012f284fbd7a753530142ee7b0660a23629652e10f"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/tus0v/150/wq.png",
+          "sha256": "a3be4fca16408ffccbd917553ab9a408e2155bf409b10e2e6615bd493b73bebb"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/tus0v/150/wk.png",
+          "sha256": "6e41c1550186499645cbacc2c91033f65ae826176333bc0a0062ddbd28009750"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/tus0v/150/bp.png",
+          "sha256": "834b530ce3cefeaf8c79b7f033f36cb64119699d2491271fbd7b0e03b9219711"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/tus0v/150/bn.png",
+          "sha256": "2141e64e9bcd398f191327089345c62629841528c393767bac00b51a2cefe522"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/tus0v/150/bb.png",
+          "sha256": "ed7efdeb72ff390da408a8cbb70f3bc741350f5cebef70c729713b6c5e5845c6"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/tus0v/150/br.png",
+          "sha256": "92cc46a11bb6e1df738e1de2e8fa5db88bbc774452bf186e9c1a6992c09b4467"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/tus0v/150/bq.png",
+          "sha256": "6f44bdd80a00d0af51b6324c10562ec95ccefbc64280cec10be0b921ba363158"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/tus0v/150/bk.png",
+          "sha256": "d0fc4ef6ccc8402d41eb7c3f8b117d23ec3ff636bf84d0d75ee5db4cf50c733a"
+        }
+      ]
+    },
+    {
+      "id": "62d07202-ed04-11f1-8f12-07b2e1be1f09",
+      "name": "Clubhouse",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/uuj0i/150/wp.png",
+          "sha256": "d98c33e928b6ba68dd70615aec7a5b88d859db2639c99bc0622d29cccd570bdc"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/uuj0i/150/wn.png",
+          "sha256": "67838fda2f44c1762d91102d8aa2cf3df34b1c013c310d253edf54fadd08c9ae"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/uuj0i/150/wb.png",
+          "sha256": "445b29b00445453a31a50a6a2e2501ad3c619ffe9757c1977b26419e135c6554"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/uuj0i/150/wr.png",
+          "sha256": "f376fcba0fef1113ad92a58b7db5aa1aa039a039c187b5ef59afa4f2004c0288"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/uuj0i/150/wq.png",
+          "sha256": "57a2c798ebf70b42d2548d3b6dce87c078014447f82e1f2dfc25d1411a6f1933"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/uuj0i/150/wk.png",
+          "sha256": "a1ba9bc3efebb5edb511a7c96f13346b8c7e6eeb516f5c3aedf8b1f08fecfb4b"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/uuj0i/150/bp.png",
+          "sha256": "018c277f1b249fb01381194d1370b3062441cc8a0a25c8d99b37631b5506a9ad"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/uuj0i/150/bn.png",
+          "sha256": "42a3dcccebc9afa7b57ca7ad9b36f370236d0d8568602ddf3299ebb510d4a783"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/uuj0i/150/bb.png",
+          "sha256": "6c492d08820665976937d777b462ad85f3a6c1b61ac2c73ece0cb91228bf2e82"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/uuj0i/150/br.png",
+          "sha256": "b2954e6841b73fd07d30f5668f6f98f276470c986c623f23029d46b914b6bb0d"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/uuj0i/150/bq.png",
+          "sha256": "033e62bade6436009353b9df9544a9b400f5b26d53ed407963572954a941c27a"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/uuj0i/150/bk.png",
+          "sha256": "22401ca40ad008c1bd5559347723955e4f93084b8bd65c39407c0a0aba8c91cc"
+        }
+      ]
+    },
+    {
+      "id": "709a8a62-ed04-11f1-be16-45d7a3d31a48",
+      "name": "Cork",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/2xe6i/150/wp.png",
+          "sha256": "5c6fb79e75c36f9ab75a03338910dbe75e09166ef0d9262ee41b8aa8b30c3d33"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/2xe6i/150/wn.png",
+          "sha256": "d6ad3a0f531a9e90a1dce8cba1ebeb998077b6455d6fe09fa3fb5bdaf47489f8"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/2xe6i/150/wb.png",
+          "sha256": "7cd6278153dadc42c268f60af798955ca34482efab66bf76fd3a70a107720137"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/2xe6i/150/wr.png",
+          "sha256": "68405a0f234e2748439ec3e492422fb2162c64e7a0c93ff953b7e9a773940f03"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/2xe6i/150/wq.png",
+          "sha256": "21d0051b06040b2ffe64fdd23f77a047c02ee0b55b17ef6b29e19981aeb9fd01"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/2xe6i/150/wk.png",
+          "sha256": "2e1a38284f43347692dd93231b81a69e16e432df0d3c54ddf4f5cbd982a1487f"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/2xe6i/150/bp.png",
+          "sha256": "bcb9141df5f95ac814d785a1ed59e271d38e683b9aefae98e42e6a2a304ef11f"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/2xe6i/150/bn.png",
+          "sha256": "198c2b1641c1adecbbe186660271a060a9229f6c95c2ace125a088b25dceff2a"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/2xe6i/150/bb.png",
+          "sha256": "07f3476c60ac799eb67594490fb15fa7216aa9c7180146c79d3e771ab2ce0ccc"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/2xe6i/150/br.png",
+          "sha256": "1e859281975f9dc4f9e1ca635d0874ce10511867b8fc38246cfeb3ddeae2b20f"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/2xe6i/150/bq.png",
+          "sha256": "a89f64669d618819d4cd0da745d90c3879370a518aeb986f1aa4612a2f85dd05"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/2xe6i/150/bk.png",
+          "sha256": "b6aa04b2bc790e01beb078a4c8b951bea6da6a4f7d9520d8aa33a4c75e5b1353"
+        }
+      ]
+    },
+    {
+      "id": "7ccfe282-ed04-11f1-9120-d3047d84ff14",
+      "name": "Crystal",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/z49nv/150/wp.png",
+          "sha256": "a42e9f39c94eec969047535a8a440723963e935d4cc48fa92af41108189a0b62"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/z49nv/150/wn.png",
+          "sha256": "ae6d8dc8a24af0efd05c08c7cfb1fffcc1704eacc0e3367c7d62d8ee945854e5"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/z49nv/150/wb.png",
+          "sha256": "386064a7aee1fefaaea2877bcb76de79ce8142b441175815bb21246650f2ad33"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/z49nv/150/wr.png",
+          "sha256": "fd4a3207873cc0ba54c55060b60d2ab057b6d5ad64c9a91a74791cbff5f81239"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/z49nv/150/wq.png",
+          "sha256": "1c962136bfff29fc0f2de3b191b1b26cba290656b82b005e3e64f63ea9e39ee1"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/z49nv/150/wk.png",
+          "sha256": "f49189808343936558286e243a7549312797fe95bff53b6a1cb841ffcedb0194"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/z49nv/150/bp.png",
+          "sha256": "95539a3c438f2d6eaa4c5b28326772556fea542b4332ff3bdaac612395fedb6b"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/z49nv/150/bn.png",
+          "sha256": "215eb66bc18183ab8751e2dfb56375bdbecfd7602d7f3516a806d5c329c15532"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/z49nv/150/bb.png",
+          "sha256": "3c717b88adc7bf2de0b86f090bb242a6457b698cfbc66deac7aec620fd6b5806"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/z49nv/150/br.png",
+          "sha256": "d67f6e3937d2641b92346480de9ba4c925e1f66abfa8589df1b1b9f29e8c1174"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/z49nv/150/bq.png",
+          "sha256": "8c343258e37714aa3ff8aebd702f875c15f3ae150dec5fd8a912ee0fdab5db11"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/z49nv/150/bk.png",
+          "sha256": "6abc169c980a4f544c1a2d103be78a5c0d0159598af72db8185a7ea0fb1e0b19"
+        }
+      ]
+    },
+    {
+      "id": "a0644b66-ed04-11f1-b535-8b89f7ea7f73",
+      "name": "Deluxe Wood",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/ywvwb/150/wp.png",
+          "sha256": "fea6344091957bf8b4df8dee0b4f79a5043279641ad9a38361fd838b33738c2f"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/ywvwb/150/wn.png",
+          "sha256": "1be211664ab521576f94498e66725b102010d3b3752d9d3a7e221173bede01f5"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/ywvwb/150/wb.png",
+          "sha256": "f217153139488d835c126a5d47fae38df148bc3bdca4fb5176ec53e884ecdb2d"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/ywvwb/150/wr.png",
+          "sha256": "34511bc7411c85edeeea882149459e3a310eeec2f21b0fd2c9574264fa38a7e8"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/ywvwb/150/wq.png",
+          "sha256": "b21f52aee125542ecf68dd6aa3de209b65df0d45f9a290d9852bf185b7e94a1b"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/ywvwb/150/wk.png",
+          "sha256": "77e78955f6027c6d4ccd182204e3ac53ae2af786051e3a206513662d9b88d295"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/ywvwb/150/bp.png",
+          "sha256": "00faa12f9491276f82254a8421b5b6e5e15640d0f3c2c70162c0d87582115de5"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/ywvwb/150/bn.png",
+          "sha256": "1095bd287ab22bf3719acfe45aac9444986369910c7b6ed10366fbf347e884a3"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/ywvwb/150/bb.png",
+          "sha256": "02778175951d672849a1b1abbfc75de18bef8612df5de2253644538e2824619b"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/ywvwb/150/br.png",
+          "sha256": "a97c5a2647ada574859348cc248c9ad2d1a391bc2502bc652e3e2d3262b7e198"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/ywvwb/150/bq.png",
+          "sha256": "1868c22e832ffcd2c7cabfc55ffd3d1384698c5f1a1ad3594b17e92d6b324ec9"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/ywvwb/150/bk.png",
+          "sha256": "22308f7ffa4f399330a206f78ba95ddd3e6a0d4cc7df84c9a86cc7356aa220b1"
+        }
+      ]
+    },
+    {
+      "id": "ad06c7f4-ed04-11f1-992e-79f2c64252de",
+      "name": "Elite",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/g8sss/150/wp.png",
+          "sha256": "257eb16775ba7f7940c21397d57021113234b0646bcef05ba4aa1f13d8251db0"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/g8sss/150/wn.png",
+          "sha256": "2a95b264fc57666a57cd56646121a1ad85d67c731c5e158452db4cf23721edac"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/g8sss/150/wb.png",
+          "sha256": "2e10db20b7607e52f31e1ce223e34009f73c6e38645d02ef62abd5b668cbe8d3"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/g8sss/150/wr.png",
+          "sha256": "141723f09dee3b9650f36b3b9faa7044006de36e4fa42573f3c71ecb54fd2c14"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/g8sss/150/wq.png",
+          "sha256": "a0620d26814ab37cc4e1062f0154cdbb9faa2057f49582463dc26f752038dbfa"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/g8sss/150/wk.png",
+          "sha256": "dd81abd4c721666eeb3907f6510052bf44237580f90ee8cc16909b4e6c7be8c8"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/g8sss/150/bp.png",
+          "sha256": "60915c6b16398d14a8b8d3f57e47b04db51f6a2164f5219270b9b115dbebf32d"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/g8sss/150/bn.png",
+          "sha256": "8b1c58023f7b4ea3a8077b32b4e05111fce9552012d98e63499ec87201d113d4"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/g8sss/150/bb.png",
+          "sha256": "db470202a304f256d4efe1e940b69130ca64e8069517235bba625b5dd5036cff"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/g8sss/150/br.png",
+          "sha256": "4e48e976d6dc5503d79e8a590df60ee9ff740c5b9fec19096fd33a049483a473"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/g8sss/150/bq.png",
+          "sha256": "1eb71b33e410f146a2175d78c07650c1b3cde85f5a01d24b0fbd8e26fde643d1"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/g8sss/150/bk.png",
+          "sha256": "50cfe668265cfe56d76cb666fceebea7d04f7eb74c84ea88c69cc9e663510f12"
+        }
+      ]
+    },
+    {
+      "id": "ba779986-ed04-11f1-ab9e-f3b3ab74446a",
+      "name": "Emerald",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/hxluf/150/wp.png",
+          "sha256": "c20b213eb4c4bbbc7ee862bed263fe9b6b5a52166e292cda381d34fa9561d4a8"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/hxluf/150/wn.png",
+          "sha256": "16777fb411979d609d05d00798c61cc9958e53e53f0318020b746a99d3a67933"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/hxluf/150/wb.png",
+          "sha256": "d3418ecf96fb4a53ea84e34947375d93edcb36484d67e679793c76b41ebd20d0"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/hxluf/150/wr.png",
+          "sha256": "43cdf51c9161679685840561abc08a5a81f8e87e013cd2d557902c088edab28d"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/hxluf/150/wq.png",
+          "sha256": "20689651958600a36eb7a3356011fd4d348a2478362461dcf7f50863e8edabfc"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/hxluf/150/wk.png",
+          "sha256": "51b7608ad9e89a4d46572c6974e571da6b9bfccfffc36e74b285e4f6a718ed24"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/hxluf/150/bp.png",
+          "sha256": "7d8bce80d079d801f3f169cc3a1ad99373f261a8df74bd8e494a516d8fe4c7e8"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/hxluf/150/bn.png",
+          "sha256": "3e408b24ad0e22c51afa32f2786bd8072376d74d7032343a03fb58a6fd1c64d4"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/hxluf/150/bb.png",
+          "sha256": "6c11d599c6981c3833a942414e2bef7c7200ece80c44b49478467951f44967cb"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/hxluf/150/br.png",
+          "sha256": "c73694d83cf7cfac312b252b809341ef11e060d169129d35d7e9421e09c91893"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/hxluf/150/bq.png",
+          "sha256": "79b673cdaaf7bb450f7df6d1ed39b72fbdc3268160fd6d3ab58116ca811304ce"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/hxluf/150/bk.png",
+          "sha256": "c8be8dc60b6e05b43167743337da12f747772ca9325ff0d9d47e3443eb909d2d"
+        }
+      ]
+    },
+    {
+      "id": "ed615e22-ed04-11f1-8ad4-2f95b8f543e2",
+      "name": "Grape",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/qe9y9/150/wp.png",
+          "sha256": "3474942238f990c0ee3ddc72b9e7addb70ffda02087eec015a05a1551dd4684e"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/qe9y9/150/wn.png",
+          "sha256": "4ced013b87b16cc706782326ad359cc92e1e92816f7d48a2ee3efff74a3354e7"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/qe9y9/150/wb.png",
+          "sha256": "172bb872d6e2d9f422f91c54a4994ad94f5d0436c45528ca75714638e02c7dc3"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/qe9y9/150/wr.png",
+          "sha256": "dcd33c8c3329b472d213ec81ce55d7e1b8122de306e26ecdfa9c32a795250097"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/qe9y9/150/wq.png",
+          "sha256": "24eb1f730cefdec365229c63458e3868b377b2e200036d960c32d78583f71b21"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/qe9y9/150/wk.png",
+          "sha256": "78ccee53933d93ff2748d8390c24e2c4b2482e10db69baaf4a8c627f495be0cd"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/qe9y9/150/bp.png",
+          "sha256": "7ef4da91a90ea9acd94e733deeecd1dcf8ac412f598112e521025f96aeacecc4"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/qe9y9/150/bn.png",
+          "sha256": "ea82ca3132323341d7d9e3696ac22b8f7952778bebfbf1b87acca09e5034749b"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/qe9y9/150/bb.png",
+          "sha256": "1be2b932d55a02d2d4e2bff75be3159f5981ca6b61b7b0a2075d34a1bc283eae"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/qe9y9/150/br.png",
+          "sha256": "7421a69a2d07530c2f0fb13c2bf135387cc8ea4ede365ba647febbbfb1c61496"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/qe9y9/150/bq.png",
+          "sha256": "c9fa89cbbd50a7f2409bd056b91251497b1eb0b0b5c5ae63ed2e65c0eecf8baf"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/qe9y9/150/bk.png",
+          "sha256": "b4bb286c2f04dc2de5cd507b80d92f5313c6bef084e955a0861fdc09c13cf55c"
+        }
+      ]
+    },
+    {
+      "id": "fa0fc0fa-ed04-11f1-8d26-dbd35a4014ad",
+      "name": "Isle of Lewis",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/1lr5l/150/wp.png",
+          "sha256": "089b01e77706b094e9d43332f7a9103ab2417cec4b023d2bfa24bc4aad648b19"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/1lr5l/150/wn.png",
+          "sha256": "ddfd836cca6478f1a2c50529af3fb42e6848700af9f182eec91330f5727ad313"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/1lr5l/150/wb.png",
+          "sha256": "4a7ab3a03230c0ffb794a1683c4cb251e41ee5e31090cb8e787db5acc85b4dd1"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/1lr5l/150/wr.png",
+          "sha256": "295b2db3e8454fd7e456196767a3ac8cc03d5d6c31569f0cb6318b8f3238f535"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/1lr5l/150/wq.png",
+          "sha256": "264893eb023375cd4003e692d9d98aa02782a68a3cc70a9343ac328cdb7e18e7"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/1lr5l/150/wk.png",
+          "sha256": "6d9d4f8d30c172268bf79b0fae5759e5e34b8375bf04f44067615aa2610096d2"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/1lr5l/150/bp.png",
+          "sha256": "456c996276d0eb1e8f9cf57d278a01f30a3522b9535c372b31abe0031858e0a3"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/1lr5l/150/bn.png",
+          "sha256": "a60c72eab2fb8ab20c1862f04ba9d5f0977484d3efc3e695da9e44418d8997bd"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/1lr5l/150/bb.png",
+          "sha256": "e6d7bf80be4447b20d2925f180d1bd48185e4d8181e2e57b985a2e0075251141"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/1lr5l/150/br.png",
+          "sha256": "bb282001aca5cb7bdbf02468af16f2b5fd3c9d75108e369d895e92c0dba15726"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/1lr5l/150/bq.png",
+          "sha256": "cd21b551652251f85dc2720d87f789ac3c872f84fbefdeb5b3024e0c612acf5d"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/1lr5l/150/bk.png",
+          "sha256": "29590a5b82291e8419edaf43f4ee78ae9e6c585aa3508ed604f49d4c4acf8627"
+        }
+      ]
+    },
+    {
+      "id": "1ef94094-ed05-11f1-80b6-e77678b6b30c",
+      "name": "Legend",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/ks13f/150/wp.png",
+          "sha256": "f6864104bf0c85c5a000d545587be19c2077874f4d66225a45a2a4549ad4fd30"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/ks13f/150/wn.png",
+          "sha256": "59d316cd8b4de194e12cbbbaad9846351048097fd6459d59981245e7c04e50f0"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/ks13f/150/wb.png",
+          "sha256": "cea7e280ffcc74edba2121f68fbbd36488a3cc5a9eb390ff2e9727d7968f5feb"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/ks13f/150/wr.png",
+          "sha256": "22a66627e16068dd092bf6450269c8c71eeeb7add8cc54d412f6f04e37d52edf"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/ks13f/150/wq.png",
+          "sha256": "a751c7c40f528028c0889c7f81df60eebf3f6d1182f1c911841cce2a788ccd58"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/ks13f/150/wk.png",
+          "sha256": "d4fbddab0177c184497f0ad4632884783102cfe380f510152b4fcc52fdb3224d"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/ks13f/150/bp.png",
+          "sha256": "6ce9c1d682f434ba13b02e8a57f3984590a31bd868d82b0de357ba8e6271862f"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/ks13f/150/bn.png",
+          "sha256": "c49249d3a26b76da73ea89c4112cbd273124323734cf881bce075b200eba3d64"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/ks13f/150/bb.png",
+          "sha256": "550f91a530b54e95bc947022222aa06f81e2605331fb9da6ad472df4ffa11691"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/ks13f/150/br.png",
+          "sha256": "52875e9e11bb167f0b0cef0ac7515476306dc82eace23fdb57189976adbf3619"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/ks13f/150/bq.png",
+          "sha256": "c0e034748a0c468cf4ce18d737fd2b3e5dc7789a3dc71d0f192734f6dfea747b"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/ks13f/150/bk.png",
+          "sha256": "5c63ddfc686a51818f27435a5bdabfa76c83c10517c2da6530971fecdc30a676"
+        }
+      ]
+    },
+    {
+      "id": "2c59dadc-ed05-11f1-aa16-835307bf60de",
+      "name": "Livre",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/uchae/150/wp.png",
+          "sha256": "518a8d444e2a8db646205fe48efe2f5c343f1667ff150f397f5dd9839191445c"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/uchae/150/wn.png",
+          "sha256": "93248b303d7078bc0fc95cca555ffc0cc0b605e2594ff354d2420ec39972941e"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/uchae/150/wb.png",
+          "sha256": "d2360b2630592cd52e4f0687836e4f00c6130ce36b61e08dceeb141c9488f591"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/uchae/150/wr.png",
+          "sha256": "1b40ffdf1ef0fc227535143cb6b7b35e953877b99e6f15973c03c7ae0119dc25"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/uchae/150/wq.png",
+          "sha256": "6df7883636c72d1d614ea0c5bfaf560816f385541142a8b9873f935f18063ab8"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/uchae/150/wk.png",
+          "sha256": "cae2deba60163bcba391308d4142b8ea410de7fd7c1222b3366c7b63684debd9"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/uchae/150/bp.png",
+          "sha256": "2f2c3c118b4f63431221bcec3a8d493b94747531d155fb576a1db7a8b1ba74c3"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/uchae/150/bn.png",
+          "sha256": "9c8b2de488d1e1f3ac2d913fae5f39e152082d64c5cded81b3c113869a6bfa3a"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/uchae/150/bb.png",
+          "sha256": "e2bbbdcb4bc3db9a06511884c9c6a93d9fa27a011dcf9eb9b0b2152a25c2c6bb"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/uchae/150/br.png",
+          "sha256": "fed39b50abfca7f3b5e36de871f225868b011f1de9e2858aa08b82db80ef6823"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/uchae/150/bq.png",
+          "sha256": "956f3997580cd45925d3b98acc76ff4753e5b33fa0d9760fea7f948c9327737c"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/uchae/150/bk.png",
+          "sha256": "f49c8790fe6945bf61522e64be240391646dee09494499741ff58b69ccd93906"
+        }
+      ]
+    },
+    {
+      "id": "38bf7732-ed05-11f1-b2f4-55e192069a16",
+      "name": "Lotus",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/qgmuj/150/wp.png",
+          "sha256": "55eeed0c92d1c7c88491e4b22931815a96e8f2dc78283d45778c7373e656131b"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/qgmuj/150/wn.png",
+          "sha256": "47f7d01ef1240f75f6a87a989f53e3a2b41bc53729273b8de2fded43ee8c6d72"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/qgmuj/150/wb.png",
+          "sha256": "50b8657fa55f0bd377a714adac9fee764b6015372fffac35aad51fac02d2a566"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/qgmuj/150/wr.png",
+          "sha256": "e705ccf3f0e6d6c07d44a3d8bd5cc4696f03c8f1dcf8900baf51a7bd4a2e1f74"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/qgmuj/150/wq.png",
+          "sha256": "05c17ec4767b1913da0a5edd8173e1561fcf63fa2bf2381e89dab3785c5b15e2"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/qgmuj/150/wk.png",
+          "sha256": "8b8dc230e374ddff537850ea8f82779606a61e151342b1588c12c043ebce13da"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/qgmuj/150/bp.png",
+          "sha256": "600288f84096a2a84d8840fe12536c0b2bd4b33b6c21f7102c34a3ffbfe6f6a0"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/qgmuj/150/bn.png",
+          "sha256": "d3c6549ee445b8afeb160426dcd280919d635ffd828b5b2c8d0cc59d6ed96baf"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/qgmuj/150/bb.png",
+          "sha256": "2195996ff2738c405b471c2b98d804269009c621b1fe821150e06e980f00b718"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/qgmuj/150/br.png",
+          "sha256": "ab23eeffcd4696ae60a79ba3785c76cba575bc59a9db5db3fce72a586b4755db"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/qgmuj/150/bq.png",
+          "sha256": "c86dc4c814e94f0bba617d14e3df9a2f6f6af89fec7d9fb635f6de7e2bcbcf4e"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/qgmuj/150/bk.png",
+          "sha256": "e24507e7f922d5a2521234600dda7c1f2b2a7c8fe7f640739c793f344bf2afd8"
+        }
+      ]
+    },
+    {
+      "id": "687008fc-ed05-11f1-8b23-07cc9be9f3ba",
+      "name": "Omega",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/rm66l/150/wp.png",
+          "sha256": "85685a1e980a8b1955c76cf5bbf23e5c2fe9ca41fe576ef314acb9da2bbdcc37"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/rm66l/150/wn.png",
+          "sha256": "83b753922553345f70d2929e9dd9986566169f7b0a310c90fe2d89c882654919"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/rm66l/150/wb.png",
+          "sha256": "b44718259a386dee58b823135da0257511a218c65beb4d15ba4d2e4f1bf75f5d"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/rm66l/150/wr.png",
+          "sha256": "fd98f97f8b81d5a7bc84d9d714fb962e279287949130abed163ea3a9d1d06347"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/rm66l/150/wq.png",
+          "sha256": "cdda3eecd7e581f8003b537989589aae87bb555a0b61c035892fd01a1dfdc34a"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/rm66l/150/wk.png",
+          "sha256": "bd61476dd7fa51d617d88660c79ec50e5c14c67ac69c27348633bad7cae561bf"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/rm66l/150/bp.png",
+          "sha256": "64c183b92b029c6bbae7e4244f17463c057f5cdfcb809858e0dc17f894e0c8c1"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/rm66l/150/bn.png",
+          "sha256": "41734feb2bf38bb945bff5b955d18aa621038e2eaa4209254d9ff2d229024625"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/rm66l/150/bb.png",
+          "sha256": "bba0429189f4a971fd677ef177811eb642f5e963f6a918a3babfde984fcb70a8"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/rm66l/150/br.png",
+          "sha256": "0b8f6b5da3f47c745a5bb662de95f83f3b155cf114fd96e879d1c2328c8bb949"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/rm66l/150/bq.png",
+          "sha256": "5d8431ec4c5013e2a7b7e06da6271595859264fbaa02e0712dd1350fd9c99c90"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/rm66l/150/bk.png",
+          "sha256": "ba04bc0c4ad896fa0cde87e67280441190cc61bff5b86bde90345d52eb66dd20"
+        }
+      ]
+    },
+    {
+      "id": "98152e0c-ed05-11f1-9683-850061a9247e",
+      "name": "Regal",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/939rr/150/wp.png",
+          "sha256": "7dec0d9598bd4c8785188038f567ecdd37b8bfeaee6e227f378228900e21ec92"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/939rr/150/wn.png",
+          "sha256": "30f79113dff63bed9c7030ad29136c1d80f31e12fe8673fda471a22bf4954786"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/939rr/150/wb.png",
+          "sha256": "eb3be79aa099d4d8c1ce6cac5e33b3f995bdb7c743cb53e3c9e5629aebbdb122"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/939rr/150/wr.png",
+          "sha256": "a33d1f6232f45fd0e59c1046a677441aad7ee34d1057f63d50f23adbfff7f2be"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/939rr/150/wq.png",
+          "sha256": "03b75953e25c59337db4f28eeac580b1f503013bf6a2236612b68efcb019eb35"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/939rr/150/wk.png",
+          "sha256": "d0671d6c753cf18a05838292ceb53fe51d8e54c8a035b020b64df2dd213ecb61"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/939rr/150/bp.png",
+          "sha256": "026840e94e0de8f6b74feb8244e78e922a7ba7ade668c2828572de9f6f0b65b1"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/939rr/150/bn.png",
+          "sha256": "a01c4ebdbd25ce225b11aa9af3c48e29d699c634bad6a9d7253186b0482ef5e0"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/939rr/150/bb.png",
+          "sha256": "cd4ab883923323477d9b21ec888798d3b003f7e7c523b11c97b21406a89f9e30"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/939rr/150/br.png",
+          "sha256": "f84987a49c4ad3b83ac35e821c23cc22e30dfa64f1dce1abe7e6ad08726b7c86"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/939rr/150/bq.png",
+          "sha256": "170e4d79b5b892b6587d8e4a75691a462e13beea201980d27d8c351fd4730695"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/939rr/150/bk.png",
+          "sha256": "8b0a95df08ddc83a545e4e46ae0b1688cc216064003ab8042153387cb92ff387"
+        }
+      ]
+    },
+    {
+      "id": "bc0d2d5a-ed05-11f1-b7d3-c106ed036de6",
+      "name": "Silver",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/wz6er/150/wp.png",
+          "sha256": "eb0314da1691e29e8d3fbc3b1803db2834cbcb936cfaa392a44641536674be58"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/wz6er/150/wn.png",
+          "sha256": "9d9267d1fed635fd65fc4f2aed8b4e000651450b411ddccdb759188e111b3f3e"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/wz6er/150/wb.png",
+          "sha256": "48d24ad217405cc506bdb8a3d523e44ef4b67050e1b724d529b2369e8e77bf66"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/wz6er/150/wr.png",
+          "sha256": "4d321e2a1be32592375439d1adb24e144e74825f731c306458d42ff733cf3c00"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/wz6er/150/wq.png",
+          "sha256": "eb4f1f0396980eb19e73a7560eaa877b8a065f9f31ae82e790ea55cf8a573320"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/wz6er/150/wk.png",
+          "sha256": "738ce7630edec99f4d5feecc187c96ec340a969c87bac5b6cf73c399bf423410"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/wz6er/150/bp.png",
+          "sha256": "2cf180e18711abab81f1c9dd4d436229b3ece461c37e589a17eb47173c10d03f"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/wz6er/150/bn.png",
+          "sha256": "2f4f12978b265669e5428e6e37d5f50677b042c044a4014eb4dd7d0a927e2e45"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/wz6er/150/bb.png",
+          "sha256": "f92f48720d90d5c16ac552d8d82caade7bdab26f89ff7231c9648d28f8a28ed5"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/wz6er/150/br.png",
+          "sha256": "ec7b6f9ecc501e6e5aaa6b879ec4c404eda2c9f245af94c63c4759495108d9d1"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/wz6er/150/bq.png",
+          "sha256": "de7a9ae11ec534970b75e6387a2d58004a6d85d3e789a956e357cb09ef2d2b4d"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/wz6er/150/bk.png",
+          "sha256": "d3b3ca71e8f4259ddc2bf84496e059365a30dbdff2a3ca6cb7b012c514502623"
+        }
+      ]
+    },
+    {
+      "id": "d22febf4-ed05-11f1-8b0d-0b55b8162b37",
+      "name": "Wellington",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/qm86h/150/wp.png",
+          "sha256": "11b5eb702ae90af601665d38fd107b4b8e3027473c4732dcdb459b766ba0b684"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/qm86h/150/wn.png",
+          "sha256": "3c4378a9b29f9aa5305f479eacb7eda16f33036351af53d501c5d460ac43ee27"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/qm86h/150/wb.png",
+          "sha256": "ef106c75c5824fee628a47fc5c6aa1e5a5e2747c380e5fdfc079faab35a1f623"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/qm86h/150/wr.png",
+          "sha256": "083f6c39e242422b81a351611291a8f227ef34fe46c8abe9d9fb4a3a159bdf5e"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/qm86h/150/wq.png",
+          "sha256": "04e2fc32c9fb7b96ab7086e6818d03e76714c7e99a527b2c65b19720e04dda5d"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/qm86h/150/wk.png",
+          "sha256": "a405662c2d6cad64792ebd898dd74d47796d5bda544ef2a5d4ccac61b620838a"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/qm86h/150/bp.png",
+          "sha256": "6780456f931763ab024cf9daefcb0a5d17f9474c5eeb1f05f12bbe6b3bcfd826"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/qm86h/150/bn.png",
+          "sha256": "18018458e7f8f7f18cfa74eb53c96847aea56aad2030f2836b92b24f9a123023"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/qm86h/150/bb.png",
+          "sha256": "8b335ee81393f34b2ef4262c7875bbd08aee3f55bb109558867badd5e866e519"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/qm86h/150/br.png",
+          "sha256": "70ef186d91d4c8406e7d7c37c0e7ac5b240bd19c130a9b28f05c06ab5dbe1367"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/qm86h/150/bq.png",
+          "sha256": "d20f8087e7ece2eea181a23e4f52811f499fcf455b88889d95495a982aa21752"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/qm86h/150/bk.png",
+          "sha256": "f6248780fcae52ee77e86739bfa6d4b81ef7e9aa5759aed8023671edacf82eee"
+        }
+      ]
+    },
+    {
+      "id": "f0142d1a-ed05-11f1-b150-513d273f5354",
+      "name": "Makonde",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/bn74h/150/wp.png",
+          "sha256": "ed1751d38b24202ba5ba153067a531e5911321d512aaf1fecb6117053b146526"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/bn74h/150/wn.png",
+          "sha256": "eeb4df861a6687e63744bc3c3c9fb729686bae6b7fe0fb36de586db183cd4504"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/bn74h/150/wb.png",
+          "sha256": "3f04ab7f1d41b143bf214dff62ff752293406b84f5c6cfe60aa80b63b0d830e7"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/bn74h/150/wr.png",
+          "sha256": "1ea182275979e688488d1bdcc4e90f536bda0161cacde4ce5ab09bf3d4143b3a"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/bn74h/150/wq.png",
+          "sha256": "8f399380c444b70b934febd2734250f0bd6928f98dfc818f0f2f5c5f07c5f516"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/bn74h/150/wk.png",
+          "sha256": "eb0118058f898da3b698a30b01aba0362c53d5afff7277c4a81a3e65623b5a00"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/bn74h/150/bp.png",
+          "sha256": "0d185738aba41bfa244d53c2c6db62c6ba7b05b03c6e36544b78aa9cb6a0f4e6"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/bn74h/150/bn.png",
+          "sha256": "5409e173d2e2c9c8c4b39733df1c095bb6b8766afd556cd2e88e680fb21cd96f"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/bn74h/150/bb.png",
+          "sha256": "8ace1cc90c4bffbb3193991abb930e4ef5436c85dccc29d06148da971da6349e"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/bn74h/150/br.png",
+          "sha256": "8d8cb68b3ce6418094388eb8aa2eef2a03147fef2d6cd509790f269ce1eddeb2"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/bn74h/150/bq.png",
+          "sha256": "2e856763eb0fbc999309d60040c19a883fd5674e628d302a7adc1d1ab3901942"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/bn74h/150/bk.png",
+          "sha256": "39115438caf4851a1278e9a9b80a05384ff05f4c4cf3d502327e47e85418134f"
+        }
+      ]
+    },
+    {
+      "id": "0802a988-ed06-11f1-b46d-5b456bf478e7",
+      "name": "Refined",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/zqcup/150/wp.png",
+          "sha256": "1496303fe836c216f5de67c697873bb8c4d51e86ed2852d4d41daee58eb814d3"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/zqcup/150/wn.png",
+          "sha256": "229ab22f82da53e257185f7bd90fccbde626f4c48d974990e95f762fa92a79a2"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/zqcup/150/wb.png",
+          "sha256": "e8db161cc04499fc5ef148d7f82a7f83ed1089eed846720fa7659259ccc5525b"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/zqcup/150/wr.png",
+          "sha256": "9e91e3f7f68cb78e8600a70d282a3c8db19488b7b2aa1c6df2d6b20e10af2d4d"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/zqcup/150/wq.png",
+          "sha256": "8bb74e4a9902bb00cae030ee687f027deabc01915988ffc92066535935880256"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/zqcup/150/wk.png",
+          "sha256": "7281ff420b3eb68ca3721689429b32b1ce7a3c8f98b7aa963aa17ee160194dba"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/zqcup/150/bp.png",
+          "sha256": "1b703dc101e92b41c36ae4af119f5c1003790cb72b5b1c95f7c2e0f70fe61c54"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/zqcup/150/bn.png",
+          "sha256": "b5c3b1f1d9f11244598304a00b0f4f9dca093a788b7dbe32d512f453d23d7df8"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/zqcup/150/bb.png",
+          "sha256": "a4ddab2d35033e8891aa6b0575edf3cfac3ec93b5d704aa3fe5641226d23af39"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/zqcup/150/br.png",
+          "sha256": "f114a4e0efd7d6b8fbc3f10ffb636fa6dfdcc7f21e39caefca09ab272a56cbad"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/zqcup/150/bq.png",
+          "sha256": "8d413d120dbd12f1b55823c1ebb5f5ba52bd1362857a2abf77e722f4168a90f6"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/zqcup/150/bk.png",
+          "sha256": "a3484d618dc51564ff518450084838528b9f7f4445cfa03047412488d08e32af"
+        }
+      ]
+    },
+    {
+      "id": "632b1288-edaa-11f1-8112-6d719e288251",
+      "name": "Yaro",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/bq4ak/150/wp.png",
+          "sha256": "bdca981479f18a0e315b017c0abc8c872812f14fbd7dfbfcf661b9d548b66699"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/bq4ak/150/wn.png",
+          "sha256": "71d9ed9974eeb1362c6eb02f4227695a33e592995e21b425cd9cb383ecd82f5b"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/bq4ak/150/wb.png",
+          "sha256": "b3f992be7d10e9050d2df16a8a4321fc2d88fb5238f62289d31c837dfbb24e62"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/bq4ak/150/wr.png",
+          "sha256": "78609dd03808c8490518ec277d8f307a587fc9c9a7285eaacc3fc4c80304dfca"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/bq4ak/150/wq.png",
+          "sha256": "fa676db15734b030dbb425ec21ce657c4e44aa4128a357a7c15a8cbdb445151c"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/bq4ak/150/wk.png",
+          "sha256": "3370aa5cd7403245cb7c2b9e0514b8c4bc1fc4df4eb69686277e2622326bfb19"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/bq4ak/150/bp.png",
+          "sha256": "64add9770cea9475c92fa951f4df58c229493177694218131ce70e8375661514"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/bq4ak/150/bn.png",
+          "sha256": "3cf53065090b9f87c687713c0556b0b8f3a50165bd5dedab9ada6ab09cf856ae"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/bq4ak/150/bb.png",
+          "sha256": "2a287745ef206364f479abf32c06f30974b02399a5d52dac0a4cf0e852c89d57"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/bq4ak/150/br.png",
+          "sha256": "3aa7d84583d9495c783d5635dc626602c081a8680f8b7f0017088ba6961e2604"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/bq4ak/150/bq.png",
+          "sha256": "69a47a231137e91d9d948ce9b057adc3d2d95d25fc73719c80f655f1e418c404"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/bq4ak/150/bk.png",
+          "sha256": "c1bc4ac5f6c575c28d853a038dc194b4e8e993a3fea19d37e1e5da4e2da7c79d"
+        }
+      ]
+    },
+    {
+      "id": "4b74df74-edb0-11f1-9e59-5722a4e455e7",
+      "name": "Howard",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/f6c0l/150/wp.png",
+          "sha256": "073361950dddc3d7ae4e6f4a3375bc8b8e4f55a1b01f266bd1cd8e88794841d7"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/f6c0l/150/wn.png",
+          "sha256": "e80dc7cfa815a0634839e8cdcda2d74f6e0154955add9f14a5f7bda24889431e"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/f6c0l/150/wb.png",
+          "sha256": "2823b347dc22bf46384d42efa461960d0095af8234b5437d501c817cd575a56a"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/f6c0l/150/wr.png",
+          "sha256": "3be33b4ad5c8fe670b45978e37f3384d0128c190c1c0e90b6f4a1146f7d1df71"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/f6c0l/150/wq.png",
+          "sha256": "8719117609839e111adeaca484fde3ab395ee80815a8b6d5e7d6ac3919b92d0b"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/f6c0l/150/wk.png",
+          "sha256": "8ffae580f0cb270555ab6a8677758bb13bd1166be769a83f70e458a7bf5c06ae"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/f6c0l/150/bp.png",
+          "sha256": "ff8f5eb59602f231dfe3267ca192581b79be3473d67b83b9d60119d066843044"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/f6c0l/150/bn.png",
+          "sha256": "33f4ad6442ef279b01d54927db54a6418dc74e4dcd42ff20c5d3b6994ddcefb9"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/f6c0l/150/bb.png",
+          "sha256": "7eb4df1a1a3446804be8a52851a770e7cbde7bd4534e1629f61adb51e72df845"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/f6c0l/150/br.png",
+          "sha256": "d56df03b25773aa1774a4c9cd068be204e00b5630a4bc19a03a77583cc3709b2"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/f6c0l/150/bq.png",
+          "sha256": "1ade62e443860f099af5fd2bb0c661eaa5187e7df4ee032e17bf760e1d5e9cb8"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/f6c0l/150/bk.png",
+          "sha256": "35af385dbacb50ad7fc53458c689ef39b56d713aaa3ff00283a629368d334f87"
+        }
+      ]
+    },
+    {
+      "id": "661e1fd4-edb0-11f1-8399-9195db9c8771",
+      "name": "Howard Wood",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/d3ofy/150/wp.png",
+          "sha256": "3687fa00cfd89c592e5ff60617b714ecd7b9e3e928e9218d5a6fdb5d9c0a3d24"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/d3ofy/150/wn.png",
+          "sha256": "cce15fdb9c0eea7dee2397e8f408790e0d9660b32dc627b0d687782a217e919c"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/d3ofy/150/wb.png",
+          "sha256": "a0febfcd53642ed1227e5d74c2dfa24da0a98f155d6adac19432f7d7d4392da8"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/d3ofy/150/wr.png",
+          "sha256": "2920ad11a1aecdf05127b8803f958d9cd1965400f1bc6aee623826833fc69449"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/d3ofy/150/wq.png",
+          "sha256": "d498f7ddaf5adddcfb29533e14e56ddc710208f36ac841a1fa5183dd81391a4a"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/d3ofy/150/wk.png",
+          "sha256": "8a27e6a62495d8c24c96e26750f63f98df5b3483344e370b69f4f2a381f90b0b"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/d3ofy/150/bp.png",
+          "sha256": "fcb3fa452fb6a1ed7890c628fb01d86f2affbcae6a4731d6ebc814b96b2224fe"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/d3ofy/150/bn.png",
+          "sha256": "3207e26fbc2605bd6a27ab7cbe509fa90160109de18b61a087e4a15f8d097e0c"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/d3ofy/150/bb.png",
+          "sha256": "09cadebd1e54914a0ce5332510ffbe15284073ec93f82ea2dd69f6eb8dddf290"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/d3ofy/150/br.png",
+          "sha256": "b3e158475ba4a37fe2ff2e122515065dc01b897ac113c75043360ea8f613020f"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/d3ofy/150/bq.png",
+          "sha256": "1d1d467dc525b57d8e26def66a36c23dc4e7a7d76ae9f3308dc719ca250433ff"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/d3ofy/150/bk.png",
+          "sha256": "14616efd3186e1bf7a4cdb34c85144001b2f5fbb37101821635fc3dbad7fcac5"
+        }
+      ]
+    },
+    {
+      "id": "874b433a-edb0-11f1-ac38-0ffb101e08ed",
+      "name": "Yaro Wood",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/i05la/150/wp.png",
+          "sha256": "106a4a89ac39a7611d09a920651418c7d12bf80ee85e7cc0b63395a734d087da"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/i05la/150/wn.png",
+          "sha256": "02e2a7416fd306177da017727688d31099c6e80757d88243cc940b38281c6cef"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/i05la/150/wb.png",
+          "sha256": "7c3f0bbbfc268587c81fe7376f8f38d606c60664d96d3f56c7173b569bd54dd5"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/i05la/150/wr.png",
+          "sha256": "f07e8c6e380768f5b87a730ba11ffb9eb265d6000ba7e9928a6822f8b1171441"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/i05la/150/wq.png",
+          "sha256": "39dd99b5fc0c6ccfad57b3e31b6644ee21d5c8ef7e732a84dc16c014f1f2e27a"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/i05la/150/wk.png",
+          "sha256": "e90219fe3b87e8a9fb4c30673dea0a1c8e83efca98927f0f071bbcd253d2a30c"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/i05la/150/bp.png",
+          "sha256": "cdc40aa10f52aac647f3ce348a0f63d98caca6c1d36e30183b11043aae2cbb69"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/i05la/150/bn.png",
+          "sha256": "5b15ecf729be1d692c2e996b2aeb8df3b2da1e0e8380e6b78ce5d9703a8347f5"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/i05la/150/bb.png",
+          "sha256": "90c39cd0c3a1cd3765e47ad6bd6b0679e6cf4fa5275ca58ed2ecd9fa88e5a486"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/i05la/150/br.png",
+          "sha256": "88c13163729a11f3aa5cbfcd19760095a019eb730261c49a59f1171335f8f1bb"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/i05la/150/bq.png",
+          "sha256": "5fe4c3b0f30cc5210fc8b434d11b2cdff8f8cd736de10b55a0f13ca8ca219ea1"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/i05la/150/bk.png",
+          "sha256": "fd381578fb650a48ba9a479998518fe72fece4628b73e6835eb7f4807ac2c3bf"
+        }
+      ]
+    },
+    {
+      "id": "1ad36f9a-f7f9-11f1-b3b0-a168f507326f",
+      "name": "Trap Door",
+      "included": true,
+      "reason": null,
+      "sources": [
+        {
+          "piece": "whitePawn",
+          "url": "https://assets-themes.chess.com/image/pieces/trap_door/150/wp.png",
+          "sha256": "a6550d70ff60bcc2fb6b83acfe0195cb36f763784b55ed05704c6b0ced9f3746"
+        },
+        {
+          "piece": "whiteKnight",
+          "url": "https://assets-themes.chess.com/image/pieces/trap_door/150/wn.png",
+          "sha256": "6a759cae021fcdac0c2fdb6234c4e05017b58215863ee805d70375691da82598"
+        },
+        {
+          "piece": "whiteBishop",
+          "url": "https://assets-themes.chess.com/image/pieces/trap_door/150/wb.png",
+          "sha256": "5bf5ecbbc0721c19d137b01a7a0ab4152915579af58ed54f59cae7340183a58a"
+        },
+        {
+          "piece": "whiteRook",
+          "url": "https://assets-themes.chess.com/image/pieces/trap_door/150/wr.png",
+          "sha256": "97e030dee1fd79cd30da5836f8c46b19491d8cfdcab64e04bac2a2721ce454e5"
+        },
+        {
+          "piece": "whiteQueen",
+          "url": "https://assets-themes.chess.com/image/pieces/trap_door/150/wq.png",
+          "sha256": "293aeb2e5185546631ae2569469c758bbbb294b49d4da57c6576747c6b4ab9d2"
+        },
+        {
+          "piece": "whiteKing",
+          "url": "https://assets-themes.chess.com/image/pieces/trap_door/150/wk.png",
+          "sha256": "d9df68f70f3998a2249b77d31a27c2dbb60bdc2ccc1149a32bb27ab64c18b89d"
+        },
+        {
+          "piece": "blackPawn",
+          "url": "https://assets-themes.chess.com/image/pieces/trap_door/150/bp.png",
+          "sha256": "554d93ef3ed0e9438cfea562fdd0338430f0c950ceb5931ae2cc324503f0cae4"
+        },
+        {
+          "piece": "blackKnight",
+          "url": "https://assets-themes.chess.com/image/pieces/trap_door/150/bn.png",
+          "sha256": "56e4bc3f918124c8aeb14bb8ab538fd41daec3767cb48b7901b60e128e3136c2"
+        },
+        {
+          "piece": "blackBishop",
+          "url": "https://assets-themes.chess.com/image/pieces/trap_door/150/bb.png",
+          "sha256": "962117de1ae377bdd9e838ac32b8682b31b2a030387ab7ce3e5f535b6b9084c1"
+        },
+        {
+          "piece": "blackRook",
+          "url": "https://assets-themes.chess.com/image/pieces/trap_door/150/br.png",
+          "sha256": "4886d11e30cda714e61befd625d063afc50c28c70d9e96db45cd3d3416ef1ed0"
+        },
+        {
+          "piece": "blackQueen",
+          "url": "https://assets-themes.chess.com/image/pieces/trap_door/150/bq.png",
+          "sha256": "9cd7b9f1837af149a4b8e05f6c1c56543d5841abafb9966f23a655acbe7d34d6"
+        },
+        {
+          "piece": "blackKing",
+          "url": "https://assets-themes.chess.com/image/pieces/trap_door/150/bk.png",
+          "sha256": "fc807490b1501eaefda098ece6ccbf6785f86445d690692749cd94dff4dd37bb"
         }
       ]
     }

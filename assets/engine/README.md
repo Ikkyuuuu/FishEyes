@@ -8,4 +8,4 @@ On first analysis, FishEyes verifies and extracts the package into `%LOCALAPPDAT
 
 Upstream: https://github.com/official-stockfish/Stockfish/releases/tag/sf_19
 
-To update, choose an official release, update both hashes and URL in the manifest, update `StockfishBundle.Version` and the notices, then run the real-engine tests. The engine version and search settings are part of the cache key.
+To update, choose an official release, update both hashes and the URL in the manifest, update the cache identity and verification report in `src/engine.rs` and the notices, then run the real-engine tests. The engine version and search settings are part of the cache key.

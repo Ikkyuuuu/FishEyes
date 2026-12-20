@@ -8,6 +8,8 @@
 *.sln.docstates
 
 # Local builds, packages, and test reports
+/target/
+/assets/models/onnxruntime.dll
 /artifacts/
 /dist/
 /assets/engine/stockfish.zip
